@@ -108,12 +108,50 @@ if (typeof document !== "undefined") {
   const outputs = ["emi", "principal", "interest", "total"];
   const format = value => `\u0930\u0941 ${new Intl.NumberFormat("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(value)}`;
   const clearResults = () => outputs.forEach(id => { document.getElementById(id).textContent = format(0); });
+  const durationUnit = document.getElementById("duration-unit");
+  const duration = document.getElementById("duration");
+  // Duration ranges are always expressed in whole months, regardless of the displayed unit.
+  const sliderPairs = ["amount", "rate", "duration"].map(id => [document.getElementById(id), document.getElementById(id + "-slider")]);
+  const syncSlider = (field, slider) => {
+    if (field.value === "") return;
+    let value = Number(field.value);
+    if (field === duration && durationUnit.value === "years") value *= 12;
+    if (!Number.isFinite(value) || value < Number(slider.min)) return;
+    const step = Number(slider.step);
+    const nearest = Math.round((value - Number(slider.min)) / step) * step + Number(slider.min);
+    if (nearest > Number(slider.max)) slider.max = nearest;
+    slider.value = nearest;
+  };
+  sliderPairs.forEach(([field, slider]) => {
+    field.addEventListener("input", () => syncSlider(field, slider));
+    slider.addEventListener("input", () => {
+      const value = Number(slider.value);
+      field.value = field === duration && durationUnit.value === "years"
+        ? Number((value / 12).toFixed(10)) : value;
+    });
+  });
+  let previousUnit = durationUnit.value;
+  durationUnit.addEventListener("change", () => {
+    if (duration.value !== "") {
+      const value = Number(duration.value);
+      if (Number.isFinite(value)) {
+        const converted = previousUnit === "months" ? value / 12 : value * 12;
+        duration.value = previousUnit === "years" && Math.abs(converted - Math.round(converted)) < 1e-8
+          ? Math.round(converted) : Number(converted.toFixed(10));
+      }
+    }
+    previousUnit = durationUnit.value;
+    duration.min = previousUnit === "years" ? 0 : 1;
+    syncSlider(duration, document.getElementById("duration-slider"));
+  });
   form.addEventListener("submit", event => {
     event.preventDefault();
     const fields = ["amount", "rate", "duration"].map(id => document.getElementById(id));
     try {
       if (fields.some(field => field.value.trim() === "" || !field.validity.valid)) throw new Error("Enter a loan amount greater than zero, a non-negative interest rate, and a whole number of months greater than zero.");
-      const [amount, rate, months] = fields.map(field => Number(field.value));
+      const [amount, rate, durationValue] = fields.map(field => Number(field.value));
+      const rawMonths = durationValue * (durationUnit.value === "years" ? 12 : 1);
+      const months = Math.abs(rawMonths - Math.round(rawMonths)) < 1e-8 ? Math.round(rawMonths) : rawMonths;
       const result = calculateLoan(amount, rate, months);
       document.getElementById("emi").textContent = format(result.emi);
       document.getElementById("principal").textContent = format(amount);
@@ -125,7 +163,15 @@ if (typeof document !== "undefined") {
       error.textContent = err.message;
     }
   });
-  form.addEventListener("reset", () => { error.textContent = ""; clearResults(); });
+  form.addEventListener("reset", () => {
+    error.textContent = ""; clearResults();
+    setTimeout(() => {
+      previousUnit = "months"; duration.min = 1;
+      const slider = document.getElementById("duration-slider");
+      slider.min = 1; slider.max = 360; slider.step = 1;
+      sliderPairs.forEach(([field, range]) => { range.value = range.min; });
+    }, 0);
+  });
   const sipForm = document.getElementById("sip-form");
   const sipError = document.getElementById("sip-error");
   const sipOutputs = ["sip-future", "sip-invested", "sip-returns"];
