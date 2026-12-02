@@ -18,7 +18,7 @@
   <main>
 <section class="home-hero"><div class="container hero-layout"><div class="hero-copy"><div class="hero-badge"><span class="dot"></span> FINANCIAL CLARITY STARTS HERE</div><h1>Financial <span>Calculator</span></h1><p>From planning a loan to building your savings, find the clarity you need to make confident money decisions.</p><div class="hero-actions"><a class="hero-button" href="#tools">Explore calculators <span aria-hidden="true">&#8594;</span></a><a class="hero-secondary" href="#about">Get to know us <span aria-hidden="true">&#8594;</span></a></div><div class="hero-footnote"><span class="hero-check" aria-hidden="true">&#10003;</span> Simple tools. Made for Nepal.</div></div><div class="hero-visual" aria-hidden="true"><div class="visual-label">A LITTLE PLANNING GOES A LONG WAY</div><div class="visual-symbol">&#2352;&#2369;</div><div class="visual-chart"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="visual-caption"><span>YOUR MONEY, YOUR GOALS</span><strong>Clarity for every step.</strong></div><div class="visual-spark">&#10022;</div></div></div></section>
     <section id="tools" class="tools-section container" aria-labelledby="tools-title"><div class="section-intro"><div><div class="overline">MADE FOR YOUR MONEY</div><h2 id="tools-title">Financial tools for everyday decisions.</h2><p>Practical calculators for the financial decisions that matter to you.</p></div><span class="tool-count">07 TOOLS &nbsp; / &nbsp; ONE PLACE</span></div><div class="tools-grid"><article class="tool-card"><div class="card-top"><span class="tool-icon" aria-hidden="true">&#37;</span><span class="tool-number">01</span></div><h3>EMI Calculator Nepal</h3><p>Estimate your monthly loan payment, total interest and repayment in NPR.</p><a href="#emi-calculator" aria-label="Open EMI Calculator">Open calculator <span aria-hidden="true">&#8594;</span></a></article>
-<article class="tool-card"><div class="card-top"><span class="tool-icon" aria-hidden="true">&#8599;</span><span class="tool-number">02</span></div><h3>SIP Calculator</h3><p>Estimate SIP returns in Nepalese rupees from monthly investments and an expected annual return.</p><a href="#sip-calculator" aria-label="Open SIP Calculator">Open calculator <span aria-hidden="true">&#8594;</span></a></article>
+<article class="tool-card"><div class="card-top"><span class="tool-icon" aria-hidden="true">&#8599;</span><span class="tool-number">02</span></div><h3>SIP Calculator Nepal</h3><p>Estimate the future value of regular monthly investments in Nepalese rupees.</p><a href="#sip-calculator" aria-label="Open SIP Calculator">Open calculator <span aria-hidden="true">&#8594;</span></a></article>
 <article class="tool-card"><div class="card-top"><span class="tool-icon" aria-hidden="true">&#9672;</span><span class="tool-number">03</span></div><h3>Fixed Deposit</h3><p>Calculate fixed deposit interest and maturity value using your chosen compounding frequency.</p><a href="#fd-calculator" aria-label="Open Fixed Deposit">Open calculator <span aria-hidden="true">&#8594;</span></a></article>
 <article class="tool-card"><div class="card-top"><span class="tool-icon" aria-hidden="true">&#43;</span><span class="tool-number">04</span></div><h3>Savings Calculator</h3><p>Estimate savings growth from an initial balance and monthly deposits, compounded monthly.</p><a href="#savings-calculator" aria-label="Open Savings Calculator">Open calculator <span aria-hidden="true">&#8594;</span></a></article>
 <article class="tool-card"><div class="card-top"><span class="tool-icon" aria-hidden="true">&#8635;</span><span class="tool-number">05</span></div><h3>Compound Interest</h3><p>Calculate compound interest in NPR and explore a year-by-year investment growth table.</p><a href="#compound-calculator" aria-label="Open Compound Interest">Open calculator <span aria-hidden="true">&#8594;</span></a></article>
@@ -65,7 +65,7 @@
       </div>
     </section>
     <section id="sip-calculator" class="calculator container sip-calculator" aria-labelledby="sip-title">
-      <div class="form-panel"><div class="section-heading"><div><div class="overline">YOUR INVESTMENT DETAILS</div><h2 id="sip-title">SIP Calculator</h2><p>See how regular investments could grow over time.</p></div><span class="heading-icon" aria-hidden="true">&#8599;</span></div>
+      <div class="form-panel"><div class="section-heading"><div><div class="overline">YOUR INVESTMENT DETAILS</div><h2 id="sip-title">SIP Calculator Nepal</h2><p>Estimate how regular monthly investments could grow in NPR.</p></div><span class="heading-icon" aria-hidden="true">&#8599;</span></div>
         <form id="sip-form" novalidate>
           <div class="field"><label for="sip-amount">Monthly investment</label><div class="input-wrap"><span>&#2352;&#2369;</span><input id="sip-amount" type="number" inputmode="decimal" min="0" step="any" placeholder="e.g. 5,000" required></div><small>Invested at the end of each month</small></div>
           <div class="field"><label for="sip-rate">Expected annual return</label><div class="input-wrap suffix"><input id="sip-rate" type="number" inputmode="decimal" min="0" step="any" placeholder="e.g. 10" required><span>% per year</span></div><small>Applied monthly at one-twelfth of the annual rate</small></div>
@@ -74,6 +74,35 @@
         </form>
       </div>
       <div class="results-panel" aria-live="polite"><div class="results-top"><div class="overline">YOUR INVESTMENT SUMMARY</div><h3>See the potential.</h3><p>An estimate of your investment growth.</p></div><div class="monthly"><span>TOTAL FUTURE VALUE</span><div id="sip-future">&#2352;&#2369; 0.00</div><small>Estimated value at the end of your investment period</small></div><div class="result-row"><span><i class="legend principal"></i>Total investment</span><strong id="sip-invested">&#2352;&#2369; 0.00</strong></div><div class="result-row"><span><i class="legend interest"></i>Estimated returns</span><strong id="sip-returns">&#2352;&#2369; 0.00</strong></div><div class="result-note"><span aria-hidden="true">&#9432;</span><p>Returns are estimates and are not guaranteed. Actual investment results may vary.</p></div></div>
+      <div class="growth-section">
+        <div class="emi-formula">
+          <h3>How to use the SIP investment calculator</h3>
+          <p>Enter your monthly investment in Nepalese rupees, an assumed annual return and the number of years you plan to invest. Select Calculate SIP to see the total amount invested, estimated returns and estimated future value. Try different contributions, rates and durations to compare scenarios.</p>
+          <p>A systematic investment plan (SIP) means investing a regular amount over time. This monthly investment calculator assumes each contribution is made at the end of the month and the same return applies each month. Returns are estimates, not guaranteed; investments can lose value and actual results will vary.</p>
+        </div>
+        <div class="emi-formula">
+          <h3>How SIP returns are calculated</h3>
+          <p>Estimated future value = P &times; ((1 + r)<sup>n</sup> &minus; 1) &divide; r, where P is the monthly investment, r is the assumed annual return divided by 12 and 100, and n is the number of years multiplied by 12. At 0% return, future value = P &times; n.</p>
+          <p>Total invested = P &times; n; estimated returns = future value &minus; total invested. The calculation assumes a constant monthly rate and excludes fees, taxes and inflation. Actual investment returns can fluctuate and may be negative.</p>
+        </div>
+        <div class="emi-formula">
+          <h3>SIP examples in NPR</h3>
+          <p>These illustrations use assumed returns, not forecasts or offers. Values are rounded to two decimal places.</p>
+          <div class="table-scroll"><table><thead><tr><th scope="col">Monthly investment</th><th scope="col">Assumed annual return</th><th scope="col">Duration</th><th scope="col">Total invested</th><th scope="col">Estimated returns</th><th scope="col">Estimated future value</th></tr></thead><tbody>
+            <tr><td>NPR 5,000</td><td>10%</td><td>10 years</td><td>NPR 6,00,000.00</td><td>NPR 4,24,224.89</td><td>NPR 10,24,224.89</td></tr>
+            <tr><td>NPR 10,000</td><td>8%</td><td>5 years</td><td>NPR 6,00,000.00</td><td>NPR 1,34,768.56</td><td>NPR 7,34,768.56</td></tr>
+            <tr><td>NPR 2,000</td><td>0%</td><td>3 years</td><td>NPR 72,000.00</td><td>NPR 0.00</td><td>NPR 72,000.00</td></tr>
+          </tbody></table></div>
+        </div>
+        <div class="emi-formula">
+          <h3>Frequently asked questions about SIPs</h3>
+          <h4>What is a SIP?</h4><p>A systematic investment plan is a way to invest a regular amount periodically. This calculator models monthly contributions; the available investment products and their terms depend on the provider.</p>
+          <h4>Can I use this SIP calculator for mutual fund planning in Nepal?</h4><p>Yes, you can use it to explore hypothetical monthly mutual fund investments in NPR. Check the fund&rsquo;s documents for its costs and risks; the estimate does not predict a fund&rsquo;s actual performance.</p>
+          <h4>Are the estimated SIP returns guaranteed?</h4><p>No. Returns are estimates based on a constant assumed rate. Markets change, returns may be negative, and the amount you receive could be lower than your contributions.</p>
+          <h4>What happens if I invest for longer?</h4><p>A longer period means more contributions and more time for potential compounding. At a positive assumed return, this can increase the projected value, but real returns are uncertain.</p>
+          <h4>Does the calculator include fees, taxes or inflation?</h4><p>No. These can reduce the amount you keep or its purchasing power. The result is a nominal estimate before these costs; check the relevant product terms and tax treatment.</p>
+        </div>
+      </div>
     </section>
     <section id="fd-calculator" class="calculator container fd-calculator" aria-labelledby="fd-title">
       <div class="form-panel"><div class="section-heading"><div><div class="overline">YOUR DEPOSIT DETAILS</div><h2 id="fd-title">Fixed Deposit Calculator</h2><p>Estimate how your deposit could grow.</p></div><span class="heading-icon" aria-hidden="true">%</span></div>
