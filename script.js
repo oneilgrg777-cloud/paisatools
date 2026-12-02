@@ -13,6 +13,16 @@ function calculateLoan(amount, annualRate, months) {
   return { emi, interest, total };
 }
 
+// Remaining balance after payments, without evaluating large compound powers.
+function loanBalance(amount, annualRate, months, paid) {
+  if (paid <= 0) return amount;
+  if (paid >= months) return 0;
+  const rate = annualRate / 1200;
+  if (rate === 0) return amount * (months - paid) / months;
+  const log = Math.log1p(rate);
+  return amount * (-Math.expm1(-(months - paid) * log)) / (-Math.expm1(-months * log));
+}
+
 function calculateSip(amount, annualRate, years) {
   if (!Number.isFinite(amount) || amount <= 0 || !Number.isFinite(annualRate) || annualRate < 0 || !Number.isSafeInteger(years) || years <= 0 || !Number.isSafeInteger(years * 12)) {
     throw new Error("Enter a monthly investment greater than zero, a non-negative return, and a whole number of years greater than zero.");
@@ -108,6 +118,48 @@ if (typeof document !== "undefined") {
   const outputs = ["emi", "principal", "interest", "total"];
   const format = value => `\u0930\u0941 ${new Intl.NumberFormat("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(value)}`;
   const clearResults = () => outputs.forEach(id => { document.getElementById(id).textContent = format(0); });
+  const chart = document.getElementById("emi-chart");
+  const chartLabel = document.getElementById("emi-chart-label");
+  const chartKey = document.getElementById("emi-chart-key");
+  let loanDetails = null;
+  const pages = { monthly: 0, yearly: 0 };
+  const clearDetails = () => {
+    loanDetails = null; chart.style.removeProperty("--principal-share");
+    chart.setAttribute("aria-label", "Calculate to see the principal and interest shares");
+    chartLabel.textContent = "Calculate to see breakdown"; chartKey.textContent = "Your repayment shares will appear here.";
+    ["monthly", "yearly"].forEach(kind => {
+      const body = document.getElementById("emi-" + kind); body.replaceChildren();
+      const row = body.insertRow(), cell = row.insertCell(); cell.colSpan = 5;
+      cell.textContent = "Calculate to see your " + (kind === "monthly" ? "monthly schedule." : "yearly breakdown.");
+      document.getElementById("emi-" + kind + "-more").hidden = true; pages[kind] = 0;
+    });
+  };
+  const appendRows = kind => {
+    const { amount, rate, months, result } = loanDetails;
+    const yearly = kind === "yearly", count = yearly ? Math.ceil(months / 12) : months;
+    const body = document.getElementById("emi-" + kind), end = Math.min(count, pages[kind] + (yearly ? 20 : 120));
+    const fragment = document.createDocumentFragment();
+    for (let i = pages[kind]; i < end; i++) {
+      const start = yearly ? i * 12 : i, finish = yearly ? Math.min(months, (i + 1) * 12) : i + 1;
+      const opening = loanBalance(amount, rate, months, start), balance = loanBalance(amount, rate, months, finish);
+      const principal = Math.max(0, opening - balance), payment = result.emi * (finish - start);
+      const interest = Math.max(0, payment - principal), row = document.createElement("tr");
+      [i + 1, format(principal), format(interest), format(payment), format(balance)].forEach(value => {
+        const cell = document.createElement("td"); cell.textContent = value; row.append(cell);
+      });
+      fragment.append(row);
+    }
+    body.append(fragment); pages[kind] = end; document.getElementById("emi-" + kind + "-more").hidden = end >= count;
+  };
+  ["monthly", "yearly"].forEach(kind => document.getElementById("emi-" + kind + "-more").addEventListener("click", () => appendRows(kind)));
+  const showDetails = (amount, rate, months, result) => {
+    clearDetails(); loanDetails = { amount, rate, months, result };
+    const share = amount / result.total * 100;
+    chart.style.setProperty("--principal-share", share + "%"); chartLabel.textContent = share.toFixed(1) + "% principal";
+    chartKey.textContent = "Principal: " + format(amount) + " (" + share.toFixed(1) + "%) | Interest: " + format(result.interest) + " (" + (100 - share).toFixed(1) + "%)";
+    chart.setAttribute("aria-label", chartKey.textContent);
+    ["monthly", "yearly"].forEach(kind => { document.getElementById("emi-" + kind).replaceChildren(); appendRows(kind); });
+  };
   const durationUnit = document.getElementById("duration-unit");
   const duration = document.getElementById("duration");
   // Duration ranges are always expressed in whole months, regardless of the displayed unit.
@@ -157,14 +209,15 @@ if (typeof document !== "undefined") {
       document.getElementById("principal").textContent = format(amount);
       document.getElementById("interest").textContent = format(result.interest);
       document.getElementById("total").textContent = format(result.total);
+      showDetails(amount, rate, months, result);
       error.textContent = "";
     } catch (err) {
-      clearResults();
+      clearResults(); clearDetails();
       error.textContent = err.message;
     }
   });
   form.addEventListener("reset", () => {
-    error.textContent = ""; clearResults();
+    error.textContent = ""; clearResults(); clearDetails();
     setTimeout(() => {
       previousUnit = "months"; duration.min = 1;
       const slider = document.getElementById("duration-slider");
@@ -324,4 +377,5 @@ if (typeof document !== "undefined") {
   });
   budgetForm.addEventListener("reset", () => { budgetError.textContent = ""; clearBudget(); });
 }
-if (typeof module !== "undefined") module.exports = { calculateLoan, calculateSip, calculateFixedDeposit, calculateSavings, calculateCompound, calculateShare, calculateBudget };
+if (typeof module !== "undefined") module.exports = { calculateLoan, loanBalance, calculateSip, calculateFixedDeposit, calculateSavings, calculateCompound, calculateShare, calculateBudget };
+
