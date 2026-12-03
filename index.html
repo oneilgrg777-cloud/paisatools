@@ -156,7 +156,7 @@
       </div>
     </section>
     <section id="savings-calculator" class="calculator container savings-calculator" aria-labelledby="savings-title">
-      <div class="form-panel"><div class="section-heading"><div><div class="overline">YOUR SAVINGS DETAILS</div><h2 id="savings-title">Savings Calculator</h2><p>See how your savings could grow over time.</p></div><span class="heading-icon" aria-hidden="true">&#8599;</span></div>
+      <div class="form-panel"><div class="section-heading"><div><div class="overline">YOUR SAVINGS DETAILS</div><h2 id="savings-title">Savings Calculator Nepal</h2><p>See how your savings could grow over time.</p></div><span class="heading-icon" aria-hidden="true">&#8599;</span></div>
         <form id="savings-form" novalidate>
           <div class="field"><label for="savings-initial">Initial savings</label><div class="input-wrap"><span>&#2352;&#2369;</span><input id="savings-initial" type="number" inputmode="decimal" min="0" step="any" placeholder="e.g. 50,000" required></div></div>
           <div class="field"><label for="savings-monthly">Monthly savings</label><div class="input-wrap"><span>&#2352;&#2369;</span><input id="savings-monthly" type="number" inputmode="decimal" min="0" step="any" placeholder="e.g. 5,000" required></div><small>Deposited at the end of each month</small></div>
@@ -166,6 +166,46 @@
         </form>
       </div>
       <div class="results-panel" aria-live="polite"><div class="results-top"><div class="overline">YOUR SAVINGS SUMMARY</div><h3>See your savings grow.</h3><p>An estimate based on your savings plan.</p></div><div class="monthly"><span>FINAL SAVINGS AMOUNT</span><div id="savings-final">&#2352;&#2369; 0.00</div><small>Estimated value at the end of your savings period</small></div><div class="result-row"><span><i class="legend principal"></i>Total contributions</span><strong id="savings-contributions">&#2352;&#2369; 0.00</strong></div><div class="result-row"><span><i class="legend interest"></i>Interest earned</span><strong id="savings-interest">&#2352;&#2369; 0.00</strong></div><div class="result-note"><span aria-hidden="true">&#9432;</span><p>Estimates exclude taxes and fees. Actual interest rates and bank rules may vary.</p></div></div>
+      <div class="growth-section">
+        <div class="emi-formula">
+          <h3>What is a savings calculator?</h3>
+          <p>A savings calculator estimates how your starting balance and regular deposits could grow over time with interest. Use this monthly savings calculator for Nepal to plan a goal in NPR, compare monthly contributions and see how saving for longer may affect your balance. The result is an estimate, not a guarantee.</p>
+        </div>
+        <div class="emi-formula">
+          <h3>How to use the savings interest calculator</h3>
+          <ol>
+            <li>Enter your initial savings in NPR, or enter 0 if you are starting from scratch.</li>
+            <li>Enter the amount you plan to save each month in NPR. Enter 0 if you will make no monthly deposits.</li>
+            <li>Enter an annual interest rate as a percentage. Check your bank&rsquo;s current rate and terms.</li>
+            <li>Enter the savings period as a whole number of years greater than zero.</li>
+            <li>Select Calculate savings to see your total contributions, estimated interest and final balance.</li>
+          </ol>
+        </div>
+        <div class="emi-formula">
+          <h3>How the savings growth calculator works</h3>
+          <p>For a positive rate, final savings = P &times; (1 + r)<sup>n</sup> + M &times; ((1 + r)<sup>n</sup> &minus; 1) / r.</p>
+          <p>P is the initial savings, M is the monthly deposit, r is the annual percentage rate divided by 100 and then by 12, and n is the number of years multiplied by 12. Total contributions are P + M &times; n; estimated interest is final savings minus total contributions. At 0% interest, final savings equal total contributions.</p>
+          <p>The calculation assumes a constant annual rate, monthly compounding, and equal deposits at the end of each month. It excludes tax and fees. Actual rates vary by bank and can change; interest calculation, crediting dates, tax and fees may also differ. Check your bank&rsquo;s terms and current tax treatment.</p>
+        </div>
+        <div class="emi-formula">
+          <h3>Savings examples in NPR</h3>
+          <p>These hypothetical rates are illustrations, not current bank offers. Each example assumes monthly compounding and deposits at month end. Values are rounded to two decimal places and exclude tax and fees.</p>
+          <div class="table-scroll"><table><thead><tr><th scope="col">Initial savings</th><th scope="col">Monthly deposit</th><th scope="col">Annual rate</th><th scope="col">Period</th><th scope="col">Contributions</th><th scope="col">Interest</th><th scope="col">Final savings</th></tr></thead><tbody>
+            <tr><td>NPR 0</td><td>NPR 5,000</td><td>5%</td><td>1 year</td><td>NPR 60,000.00</td><td>NPR 1,394.28</td><td>NPR 61,394.28</td></tr>
+            <tr><td>NPR 50,000</td><td>NPR 3,000</td><td>6%</td><td>3 years</td><td>NPR 158,000.00</td><td>NPR 19,842.34</td><td>NPR 177,842.34</td></tr>
+            <tr><td>NPR 100,000</td><td>NPR 10,000</td><td>4%</td><td>5 years</td><td>NPR 700,000.00</td><td>NPR 85,089.44</td><td>NPR 785,089.44</td></tr>
+          </tbody></table></div>
+        </div>
+        <div class="emi-formula">
+          <h3>Frequently asked questions</h3>
+          <h4>How much should I save each month?</h4><p>That depends on your income, expenses and goal. Try different monthly amounts and whole-year periods to see how they affect the estimate, then choose an amount that fits your budget.</p>
+          <h4>Can I calculate savings without an initial deposit?</h4><p>Yes. Enter 0 for initial savings and add your planned monthly amount. You can also enter 0 for monthly savings to estimate growth on an initial balance alone.</p>
+          <h4>How is savings interest calculated?</h4><p>The calculator divides the annual rate by 12 and compounds it monthly. It adds each monthly deposit at the end of the month, so that deposit starts earning interest in the following month.</p>
+          <h4>What happens if the interest rate is 0%?</h4><p>No interest is added. Your final savings equal your initial amount plus all monthly contributions.</p>
+          <h4>Does the estimate include tax and fees?</h4><p>No. Both the interest and final balance are before tax and fees. Tax treatment and bank charges can reduce the amount you receive; check the current rules and your bank&rsquo;s terms.</p>
+        </div>
+        <div class="emi-formula"><h3>Explore related calculators</h3><p>Estimate a term deposit with the <a href="#fd-calculator">Fixed Deposit Calculator</a>, or explore growth on a single principal with the <a href="#compound-calculator">Compound Interest Calculator</a>.</p></div>
+      </div>
     </section>
     <section id="compound-calculator" class="calculator container compound-calculator" aria-labelledby="compound-title">
       <div class="form-panel"><div class="section-heading"><div><div class="overline">YOUR INVESTMENT DETAILS</div><h2 id="compound-title">Compound Interest Calculator</h2><p>Explore how interest can grow your investment.</p></div><span class="heading-icon" aria-hidden="true">%</span></div>
