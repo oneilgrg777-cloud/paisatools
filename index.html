@@ -208,7 +208,7 @@
       </div>
     </section>
     <section id="compound-calculator" class="calculator container compound-calculator" aria-labelledby="compound-title">
-      <div class="form-panel"><div class="section-heading"><div><div class="overline">YOUR INVESTMENT DETAILS</div><h2 id="compound-title">Compound Interest Calculator</h2><p>Explore how interest can grow your investment.</p></div><span class="heading-icon" aria-hidden="true">%</span></div>
+      <div class="form-panel"><div class="section-heading"><div><div class="overline">YOUR INVESTMENT DETAILS</div><h2 id="compound-title">Compound Interest Calculator Nepal</h2><p>Explore how interest can grow your investment.</p></div><span class="heading-icon" aria-hidden="true">%</span></div>
         <form id="compound-form" novalidate>
           <div class="field"><label for="compound-principal">Principal amount</label><div class="input-wrap"><span>&#2352;&#2369;</span><input id="compound-principal" type="number" inputmode="decimal" min="0" step="any" placeholder="e.g. 100,000" required></div></div>
           <div class="field"><label for="compound-rate">Annual interest rate</label><div class="input-wrap suffix"><input id="compound-rate" type="number" inputmode="decimal" min="0" step="any" placeholder="e.g. 8" required><span>% per year</span></div></div>
@@ -219,6 +219,50 @@
       </div>
       <div class="results-panel" aria-live="polite"><div class="results-top"><div class="overline">YOUR INVESTMENT SUMMARY</div><h3>See your investment grow.</h3><p>An estimate based on a fixed interest rate.</p></div><div class="monthly"><span>FINAL INVESTMENT VALUE</span><div id="compound-final">&#2352;&#2369; 0.00</div><small>Estimated value at the end of the investment period</small></div><div class="result-row"><span><i class="legend principal"></i>Principal amount</span><strong id="compound-original">&#2352;&#2369; 0.00</strong></div><div class="result-row"><span><i class="legend interest"></i>Total interest earned</span><strong id="compound-interest">&#2352;&#2369; 0.00</strong></div><div class="result-note"><span aria-hidden="true">&#9432;</span><p>Estimates assume a constant rate and exclude taxes and fees.</p></div></div>
       <div class="growth-section"><h3>Year-by-year growth</h3><p>Balances and total interest at the end of each year.</p><div class="table-scroll"><table><thead><tr><th scope="col">Year</th><th scope="col">Interest earned</th><th scope="col">Investment value</th></tr></thead><tbody id="compound-growth"><tr><td colspan="3">Calculate to see your annual breakdown.</td></tr></tbody></table></div></div>
+      <div class="growth-section">
+        <div class="emi-formula">
+          <h3>What is compound interest?</h3>
+          <p>Compound interest is interest calculated on your original amount and on interest already added to it. This compound interest calculator for Nepal estimates how one amount in NPR could grow when interest is reinvested over time.</p>
+        </div>
+        <div class="emi-formula">
+          <h3>How to use the calculator</h3>
+          <ol>
+            <li>Enter a principal amount greater than zero in NPR.</li>
+            <li>Enter a non-negative annual interest rate as a percentage.</li>
+            <li>Enter a whole number of years from 1 to 100.</li>
+            <li>Choose monthly, quarterly, half-yearly or annual compounding.</li>
+            <li>Select Calculate interest to see the estimated final value, total interest and year-by-year growth.</li>
+          </ol>
+        </div>
+        <div class="emi-formula">
+          <h3>Compound interest formula</h3>
+          <p>Final value = P &times; (1 + r / n)<sup>n &times; t</sup>. Total interest = final value &minus; P.</p>
+          <p>P is the starting principal, r is the annual interest rate divided by 100, n is the number of compounding periods per year, and t is the number of years. Choose n = 12 for the monthly compound interest calculator, 4 for quarterly, 2 for half-yearly, or 1 for the yearly compound interest calculator. At 0% interest, the final value equals the principal.</p>
+          <p>The estimate assumes a constant rate, interest reinvested at each compounding period and no additional deposits or withdrawals. Results exclude taxes and fees. Actual interest rates and product terms vary by provider and may change; check how your bank calculates and credits interest and what charges or taxes apply.</p>
+        </div>
+        <div class="emi-formula">
+          <h3>Simple interest vs compound interest</h3>
+          <p>Simple interest is calculated on the original principal only. Compound interest also earns interest on previously added interest. For example, NPR 100,000 at a hypothetical 7% for two years earns NPR 14,000 in simple interest, compared with NPR 14,490 when compounded annually, before tax and fees.</p>
+        </div>
+        <div class="emi-formula">
+          <h3>Compound interest examples in NPR</h3>
+          <p>These hypothetical rates illustrate the formula and are not current bank offers. Values are rounded to two decimal places and exclude tax and fees.</p>
+          <div class="table-scroll"><table><thead><tr><th scope="col">Principal</th><th scope="col">Annual rate</th><th scope="col">Period</th><th scope="col">Compounding</th><th scope="col">Interest</th><th scope="col">Final value</th></tr></thead><tbody>
+            <tr><td>NPR 100,000</td><td>7%</td><td>2 years</td><td>Annually</td><td>NPR 14,490.00</td><td>NPR 114,490.00</td></tr>
+            <tr><td>NPR 200,000</td><td>6%</td><td>3 years</td><td>Quarterly</td><td>NPR 39,123.63</td><td>NPR 239,123.63</td></tr>
+            <tr><td>NPR 500,000</td><td>8%</td><td>5 years</td><td>Monthly</td><td>NPR 244,922.85</td><td>NPR 744,922.85</td></tr>
+          </tbody></table></div>
+        </div>
+        <div class="emi-formula">
+          <h3>Frequently asked questions</h3>
+          <h4>How does compounding frequency affect the result?</h4><p>For the same positive annual rate and period, more frequent compounding produces a higher estimate because interest is added to the balance more often. Compare the available frequencies using your provider&rsquo;s terms.</p>
+          <h4>What compound interest rate should I enter?</h4><p>Enter the annual rate relevant to your deposit or investment. Rates vary by provider and product and may change, so check the current offer and its terms.</p>
+          <h4>Can I add monthly savings to this calculation?</h4><p>This calculator models one starting amount without additional deposits. To estimate regular monthly deposits, use the <a href="#savings-calculator">Savings Calculator</a>.</p>
+          <h4>What happens at 0% interest?</h4><p>No interest is earned and the final value stays equal to your original principal for every year shown.</p>
+          <h4>Does the estimate include taxes and fees?</h4><p>No. Interest and final value are shown before taxes and fees, which can reduce your actual return. Check the applicable tax treatment and provider charges.</p>
+        </div>
+        <div class="emi-formula"><h3>Explore related calculators</h3><p>Plan regular contributions with the <a href="#savings-calculator">Savings Calculator</a> or estimate a term deposit using the <a href="#fd-calculator">Fixed Deposit Calculator</a>.</p></div>
+      </div>
     </section>
     <section id="share-calculator" class="calculator container share-calculator" aria-labelledby="share-title">
       <div class="form-panel"><div class="section-heading"><div><div class="overline">YOUR SHARE TRANSACTION</div><h2 id="share-title">NEPSE Share Profit/Loss</h2><p>Enter your transaction values and applicable charges.</p></div><span class="heading-icon" aria-hidden="true">&#8599;</span></div>
