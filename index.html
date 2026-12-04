@@ -269,7 +269,7 @@
       </div>
     </section>
     <section id="share-calculator" class="calculator container share-calculator" aria-labelledby="share-title">
-      <div class="form-panel"><div class="section-heading"><div><div class="overline">YOUR SHARE TRANSACTION</div><h2 id="share-title">NEPSE Share Profit/Loss Calculator Nepal</h2><p>Enter your transaction values and applicable charges.</p></div><span class="heading-icon" aria-hidden="true">&#8599;</span></div>
+      <div class="form-panel"><div class="section-heading"><div><div class="overline">YOUR SHARE TRANSACTION</div><h2 id="share-title">NEPSE Share Profit Loss Calculator Nepal</h2><p>Enter your transaction values and applicable charges.</p></div><span class="heading-icon" aria-hidden="true">&#8599;</span></div>
         <form id="share-form" novalidate>
           <div class="field"><label for="share-buy">Buy price per share</label><div class="input-wrap"><span>&#2352;&#2369;</span><input id="share-buy" type="number" inputmode="decimal" min="0" step="any" required></div></div>
           <div class="field"><label for="share-sell">Sell price per share</label><div class="input-wrap"><span>&#2352;&#2369;</span><input id="share-sell" type="number" inputmode="decimal" min="0" step="any" required></div></div>
@@ -290,27 +290,32 @@
       </div>
       <div class="growth-section">
         <div class="emi-formula">
-          <h3>Estimate your share transaction result</h3>
-          <p>This NEPSE share profit and loss calculator estimates the result of buying and selling a number of shares in NPR. It uses the prices, charges and tax rate you enter to show the net result, return on buying cost and estimated break-even selling price. It is a planning estimate, not a broker settlement statement.</p>
+          <h3>What is a NEPSE Share Profit/Loss Calculator?</h3>
+          <p>This NEPSE Share Calculator estimates the outcome of buying and selling a chosen number of shares in NPR. It uses your prices, charges and tax rate to show the modeled net result, return on buying cost and break-even selling price. Use this NEPSE Buy Sell Calculator to compare scenarios; its result is a planning estimate, not a broker settlement statement.</p>
         </div>
         <div class="emi-formula">
           <h3>How to use the calculator</h3>
           <ol>
-            <li>Enter the buy and sell prices per share in NPR and the whole number of shares.</li>
+            <li>Enter a buy price greater than zero, a non-negative sell price per share in NPR and a positive whole number of shares.</li>
             <li>Enter the buying and selling broker commission percentages separately.</li>
             <li>Enter the SEBON fee percentages for buying and selling, and the flat DP charge for the sale in NPR.</li>
             <li>Enter the applicable capital gains tax rate. Complete every field and use 0 where a charge does not apply.</li>
             <li>Select Calculate profit/loss and review the cost, proceeds, tax, return and break-even price.</li>
           </ol>
-          <p>Check applicable rates and charges with your broker and the relevant authorities. The calculator does not supply or verify current rates.</p>
+          <p>Enter percentage rates from 0 to 100; the combined selling commission and selling SEBON percentage must be less than 100. Check applicable rates and charges with your broker and the relevant authorities. This Share Profit Calculator Nepal does not supply or verify current rates.</p>
         </div>
         <div class="emi-formula">
           <h3>How profit, loss and break-even are calculated</h3>
-          <p>Gross buy value = buy price &times; quantity; gross sell value = sell price &times; quantity. The calculator applies each entered broker commission and SEBON percentage to the gross value on its respective side.</p>
+          <p>Gross buy value = buy price &times; quantity; gross sell value = sell price &times; quantity. Gross profit or loss before charges = gross sell value &minus; gross buy value. A negative result is a gross loss. The calculator uses the gross values as inputs to its net calculation.</p>
           <p>Buying cost = gross buy value + buying commission + buying SEBON fee. Proceeds before tax = gross sell value &minus; selling commission &minus; selling SEBON fee &minus; flat DP charge. Tax = the entered tax rate &times; the positive part of (proceeds before tax &minus; buying cost); the model sets tax to zero on a loss.</p>
           <p>Net selling amount = proceeds before tax &minus; tax. Net profit or loss = net selling amount &minus; buying cost. Return (%) = net profit or loss &divide; buying cost &times; 100.</p>
           <p>Break-even price per share = (buying cost + DP charge) &divide; [quantity &times; (1 &minus; selling commission rate &minus; selling SEBON rate)], with the selling rates expressed as decimals. The estimate uses the entered selling rates and DP charge; its model has no tax at zero gain. Actual executable prices and settlement rules may differ.</p>
           <p>Broker commission and SEBON fees are modeled only as percentages entered for each side; DP is one flat charge per sale. The model excludes minimum fees, other charges, transaction rounding rules and tax adjustments. It does not determine your actual tax liability or account for other transactions. Confirm your settlement and applicable rules with your broker or tax adviser.</p>
+        </div>
+        <div class="emi-formula">
+          <h3>How charges and tax are treated</h3>
+          <p>Broker commission is modeled as a percentage of the gross buy or sell value, using the separate rates you enter. SEBON fees are likewise modeled as separate percentages on each side. Enter zero for a side where a charge does not apply; the calculator does not determine which rates or minimum charges apply to your trade.</p>
+          <p>The DP charge is one flat NPR amount deducted from the sale. The entered capital gains tax rate applies only to a positive modeled gain after the entered buying and selling costs; the model applies no tax to a loss. Fees, tax bases and settlement rules may differ in practice, so verify them with your broker or tax adviser.</p>
         </div>
         <div class="emi-formula">
           <h3>Share transaction examples in NPR</h3>
@@ -330,6 +335,7 @@
           <h4>What does the break-even price mean?</h4><p>It is the modeled price per share at which proceeds cover the entered buying cost, selling percentages and DP charge. Tax is zero at zero gain in this model; actual trade prices, rounding and other charges may affect the outcome.</p>
         </div>
         <div class="emi-formula"><h3>Explore related calculators</h3><p>Explore a regular investment estimate with the <a href="#sip-calculator">SIP Calculator</a> or plan monthly income and expenses with the <a href="#budget-calculator">Personal Budget Calculator</a>.</p></div>
+        <div class="emi-formula"><h3>Financial disclaimer</h3><p>This tool provides an illustrative estimate for general information, not investment, financial or tax advice. Prices, fees, tax treatment and settlement outcomes can differ from the inputs and assumptions used here. Verify your transaction and applicable charges with your broker and consult a qualified adviser when needed.</p></div>
       </div>
     </section>
     <section id="budget-calculator" class="calculator container budget-calculator" aria-labelledby="budget-title">
