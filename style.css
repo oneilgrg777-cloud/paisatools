@@ -70,3 +70,40 @@ html{scroll-behavior:smooth}.header-inner{gap:24px}.main-nav{display:flex;align-
   #emi-calculator .emi-duration select { flex: 1 1 100%; width: 100%; max-width: none; }
   .budget-chart-row { min-width: 0; }
 }
+
+/* Readable secondary copy on the site's white and pale-green surfaces. */
+.brand small,
+.header-label,
+.hero p,
+.section-heading p,
+.results-top p,
+.input-wrap span,
+.field small,
+.result-row,
+.result-note,
+.bottom-note,
+footer,
+.footer-inner a,
+.growth-section p,
+.growth-section th,
+.guideline-values span,
+.hero-copy p,
+.hero-footnote,
+.section-intro p,
+.calculator-intro p,
+.tool-count,
+.tool-number,
+.tool-card p,
+.about-layout p,
+.info-section p,
+.legal-heading p,
+.legal-content p,
+.emi-chart-key,
+.emi-formula p { color: #486455; }
+.input-wrap input::placeholder { color: #486455; opacity: 1; }
+.eyebrow, .overline, .results-top .overline { color: #0e7049; }
+.monthly span, .monthly small,
+.visual-label, .visual-caption span { color: #eef7f0; }
+.calculator-nav a:hover, .calculator-nav a:focus-visible { color: #0e7049; }
+.bottom-note span { color: #0e7049; }
+.hero-check, .heading-icon { color: #0e7049; }
