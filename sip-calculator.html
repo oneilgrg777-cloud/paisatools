@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SIP Calculator Nepal: Monthly Investment Growth in NPR | PaisaTools</title>
+<meta name="description" content="Use the SIP Calculator Nepal to estimate the future value of monthly investments in NPR. Compare contributions, assumed returns and investment periods.">
+<link rel="canonical" href="https://oneilgrg777-cloud.github.io/paisatools/sip-calculator.html">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+<script src="analytics.js" defer></script>
+</head>
+<body>
+<header class="site-header"><div class="container header-inner"><a class="brand" href="index.html" aria-label="PaisaTools home"><span class="brand-mark">&#2352;&#2369;</span><span>Paisa<span class="brand-green">Tools</span><small>SMARTER MONEY DECISIONS</small></span></a><nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="index.html#tools">All calculators</a><a href="index.html#savings-calculator">Savings calculator</a></nav></div></header>
+<main>
+<div class="hero container"><div class="eyebrow">PLAN YOUR INVESTMENTS</div><h1>SIP Calculator Nepal</h1><p>Explore how regular monthly investments in Nepalese rupees could grow over time under your chosen assumptions.</p></div>
+    <section id="sip-calculator" class="calculator container sip-calculator" aria-labelledby="sip-title">
+      <div class="form-panel"><div class="section-heading"><div><div class="overline">YOUR INVESTMENT DETAILS</div><h2 id="sip-title">SIP Calculator Nepal</h2><p>Estimate how regular monthly investments could grow in NPR.</p></div><span class="heading-icon" aria-hidden="true">&#8599;</span></div>
+        <form id="sip-form" novalidate>
+          <div class="field"><label for="sip-amount">Monthly investment</label><div class="input-wrap"><span>&#2352;&#2369;</span><input id="sip-amount" type="number" inputmode="decimal" min="0" step="any" placeholder="e.g. 5,000" required></div><small>Invested at the end of each month</small></div>
+          <div class="field"><label for="sip-rate">Expected annual return</label><div class="input-wrap suffix"><input id="sip-rate" type="number" inputmode="decimal" min="0" step="any" placeholder="e.g. 10" required><span>% per year</span></div><small>Applied monthly at one-twelfth of the annual rate</small></div>
+          <div class="field"><label for="sip-years">Investment duration</label><div class="input-wrap suffix"><input id="sip-years" type="number" inputmode="numeric" min="1" step="1" placeholder="e.g. 10" required><span>years</span></div><small>Enter a whole number of years</small></div>
+          <p id="sip-error" class="error" role="alert"></p><div class="actions"><button class="primary" type="submit">Calculate SIP <span aria-hidden="true">&#8594;</span></button><button class="secondary" type="reset">Reset</button></div>
+        </form>
+      </div>
+      <div class="results-panel" aria-live="polite"><div class="results-top"><div class="overline">YOUR INVESTMENT SUMMARY</div><h3>See the potential.</h3><p>An estimate of your investment growth.</p></div><div class="monthly"><span>TOTAL FUTURE VALUE</span><div id="sip-future">&#2352;&#2369; 0.00</div><small>Estimated value at the end of your investment period</small></div><div class="result-row"><span><i class="legend principal"></i>Total investment</span><strong id="sip-invested">&#2352;&#2369; 0.00</strong></div><div class="result-row"><span><i class="legend interest"></i>Estimated returns</span><strong id="sip-returns">&#2352;&#2369; 0.00</strong></div><div class="result-note"><span aria-hidden="true">&#9432;</span><p>Returns are estimates and are not guaranteed. Actual investment results may vary.</p></div></div>
+      <div class="growth-section">
+        <div class="emi-formula">
+          <h3>How to use the SIP investment calculator</h3>
+          <p>Enter your monthly investment in Nepalese rupees, an assumed annual return and the number of years you plan to invest. Select Calculate SIP to see the total amount invested, estimated returns and estimated future value. Try different contributions, rates and durations to compare scenarios.</p>
+          <p>A systematic investment plan (SIP) means investing a regular amount over time. This monthly investment calculator assumes each contribution is made at the end of the month and the same return applies each month. Returns are estimates, not guaranteed; investments can lose value and actual results will vary.</p>
+        </div>
+        <div class="emi-formula">
+          <h3>How SIP returns are calculated</h3>
+          <p>Estimated future value = P &times; ((1 + r)<sup>n</sup> &minus; 1) &divide; r, where P is the monthly investment, r is the assumed annual return divided by 12 and 100, and n is the number of years multiplied by 12. At 0% return, future value = P &times; n.</p>
+          <p>Total invested = P &times; n; estimated returns = future value &minus; total invested. The calculation assumes a constant monthly rate and excludes fees, taxes and inflation. Actual investment returns can fluctuate and may be negative.</p>
+        </div>
+        <div class="emi-formula">
+          <h3>SIP examples in NPR</h3>
+          <p>These illustrations use assumed returns, not forecasts or offers. Values are rounded to two decimal places.</p>
+          <div class="table-scroll"><table><thead><tr><th scope="col">Monthly investment</th><th scope="col">Assumed annual return</th><th scope="col">Duration</th><th scope="col">Total invested</th><th scope="col">Estimated returns</th><th scope="col">Estimated future value</th></tr></thead><tbody>
+            <tr><td>NPR 5,000</td><td>10%</td><td>10 years</td><td>NPR 6,00,000.00</td><td>NPR 4,24,224.89</td><td>NPR 10,24,224.89</td></tr>
+            <tr><td>NPR 10,000</td><td>8%</td><td>5 years</td><td>NPR 6,00,000.00</td><td>NPR 1,34,768.56</td><td>NPR 7,34,768.56</td></tr>
+            <tr><td>NPR 2,000</td><td>0%</td><td>3 years</td><td>NPR 72,000.00</td><td>NPR 0.00</td><td>NPR 72,000.00</td></tr>
+          </tbody></table></div>
+        </div>
+        <div class="emi-formula">
+          <h3>Frequently asked questions about SIPs</h3>
+          <h4>What is a SIP?</h4><p>A systematic investment plan is a way to invest a regular amount periodically. This calculator models monthly contributions; the available investment products and their terms depend on the provider.</p>
+          <h4>Can I use this SIP calculator for mutual fund planning in Nepal?</h4><p>Yes, you can use it to explore hypothetical monthly mutual fund investments in NPR. Check the fund&rsquo;s documents for its costs and risks; the estimate does not predict a fund&rsquo;s actual performance.</p>
+          <h4>Are the estimated SIP returns guaranteed?</h4><p>No. Returns are estimates based on a constant assumed rate. Markets change, returns may be negative, and the amount you receive could be lower than your contributions.</p>
+          <h4>What happens if I invest for longer?</h4><p>A longer period means more contributions and more time for potential compounding. At a positive assumed return, this can increase the projected value, but real returns are uncertain.</p>
+          <h4>Does the calculator include fees, taxes or inflation?</h4><p>No. These can reduce the amount you keep or its purchasing power. The result is a nominal estimate before these costs; check the relevant product terms and tax treatment.</p>
+        </div>
+      </div>
+    </section>
+
+<section class="container info-section" aria-labelledby="related-title"><div><h2 id="related-title">Explore more calculators</h2></div><div><p>Estimate loan payments with the <a href="emi-calculator.html">EMI Calculator Nepal</a>, plan deposits with the <a href="index.html#savings-calculator">Savings Calculator</a>, or explore a term deposit with the <a href="index.html#fd-calculator">Fixed Deposit Calculator</a>.</p><h2>Financial disclaimer</h2><p>This calculator is for general information and planning, not financial or investment advice. It assumes fixed monthly returns and end-of-month contributions and excludes fees, taxes and inflation. Actual investment returns fluctuate, can be negative and are not guaranteed; you may lose money. Review the product terms and risks and consider qualified advice before investing.</p></div></section>
+</main>
+<footer><div class="container footer-inner"><span>&copy; PaisaTools</span><nav aria-label="Footer navigation"><a href="index.html">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="disclaimer.html">Disclaimer</a></nav></div></footer>
+<script>
+"use strict";
+function calculateSip(amount, annualRate, years) {
+  if (!Number.isFinite(amount) || amount <= 0 || !Number.isFinite(annualRate) || annualRate < 0 || !Number.isSafeInteger(years) || years <= 0 || !Number.isSafeInteger(years * 12)) {
+    throw new Error("Enter a monthly investment greater than zero, a non-negative return, and a whole number of years greater than zero.");
+  }
+  const months = years * 12;
+  const rate = annualRate / 1200;
+  const invested = amount * months;
+  const future = rate === 0 ? invested : amount * Math.expm1(months * Math.log1p(rate)) / rate;
+  const returns = Math.max(0, future - invested);
+  if (![invested, future, returns].every(Number.isFinite)) throw new Error("These values are too large to calculate. Please enter smaller values.");
+  return { invested, returns, future };
+}
+
+
+if (typeof document !== "undefined") {
+  const format = value => `\u0930\u0941 ${new Intl.NumberFormat("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(value)}`;
+  const sipForm = document.getElementById("sip-form");
+  const sipError = document.getElementById("sip-error");
+  const sipOutputs = ["sip-future", "sip-invested", "sip-returns"];
+  const clearSip = () => sipOutputs.forEach(id => { document.getElementById(id).textContent = format(0); });
+  sipForm.addEventListener("submit", event => {
+    event.preventDefault();
+    const fields = ["sip-amount", "sip-rate", "sip-years"].map(id => document.getElementById(id));
+    try {
+      if (fields.some(field => field.value.trim() === "" || !field.validity.valid)) throw new Error("Enter a monthly investment greater than zero, a non-negative return, and a whole number of years greater than zero.");
+      const result = calculateSip(...fields.map(field => Number(field.value)));
+      document.getElementById("sip-future").textContent = format(result.future);
+      document.getElementById("sip-invested").textContent = format(result.invested);
+      document.getElementById("sip-returns").textContent = format(result.returns);
+      sipError.textContent = "";
+    } catch (err) {
+      clearSip();
+      sipError.textContent = err.message;
+    }
+  });
+  sipForm.addEventListener("reset", () => { sipError.textContent = ""; clearSip(); });
+}
+</script>
+</body>
+</html>
