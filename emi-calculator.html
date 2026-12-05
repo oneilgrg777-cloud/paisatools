@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EMI Calculator Nepal: Monthly Loan Payments in NPR | PaisaTools</title>
+<meta name="description" content="Use the EMI Calculator Nepal to estimate monthly loan payments, total interest and repayment schedules in NPR. Compare loan amounts, rates and terms.">
+<link rel="canonical" href="https://oneilgrg777-cloud.github.io/paisatools/emi-calculator.html">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+<script src="analytics.js" defer></script>
+</head>
+<body>
+<header class="site-header"><div class="container header-inner"><a class="brand" href="index.html" aria-label="PaisaTools home"><span class="brand-mark">&#2352;&#2369;</span><span>Paisa<span class="brand-green">Tools</span><small>SMARTER MONEY DECISIONS</small></span></a><nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="index.html#tools">All calculators</a><a href="index.html#budget-calculator">Budget calculator</a></nav></div></header>
+<main>
+<div class="hero container"><div class="eyebrow">PLAN YOUR LOAN</div><h1>EMI Calculator Nepal</h1><p>Estimate your monthly loan payment in Nepalese rupees and explore how your repayment changes with the amount, rate and term.</p></div>
+    <section id="emi-calculator" class="calculator container" aria-labelledby="calculator-title">
+      <div class="form-panel"><div class="section-heading"><div><div class="overline">YOUR LOAN DETAILS</div><h2 id="calculator-title">EMI Calculator Nepal</h2><p>Estimate your monthly loan payment and total interest in NPR.</p></div><span class="heading-icon" aria-hidden="true">%</span></div>
+        <form id="emi-form" novalidate>
+          <div class="field"><label for="amount">Loan amount</label><div class="input-wrap"><span>&#2352;&#2369;</span><input id="amount" name="amount" type="number" inputmode="decimal" min="0" step="any" placeholder="e.g. 1,000,000" required></div><input class="emi-slider" id="amount-slider" type="range" min="0" max="10000000" step="10000" value="0" aria-label="Loan amount slider"><small>The total amount you plan to borrow</small></div>
+          <div class="field"><label for="rate">Annual interest rate</label><div class="input-wrap suffix"><input id="rate" name="rate" type="number" inputmode="decimal" min="0" step="any" placeholder="e.g. 10.5" required><span>% per year</span></div><input class="emi-slider" id="rate-slider" type="range" min="0" max="30" step="0.1" value="0" aria-label="Annual interest rate slider"></div>
+          <div class="field"><label for="duration">Loan duration</label><div class="emi-duration"><div class="input-wrap"><input id="duration" name="duration" type="number" inputmode="decimal" min="1" step="any" placeholder="e.g. 120" required></div><label class="emi-unit-label" for="duration-unit">Duration unit</label><select id="duration-unit"><option value="months">Months</option><option value="years">Years</option></select></div><input class="emi-slider" id="duration-slider" type="range" min="1" max="360" step="1" value="1" aria-label="Loan duration slider (months)"><small>Enter a duration equivalent to a whole number of months</small></div>
+          <p id="error" class="error" role="alert"></p><div class="actions"><button class="primary" type="submit">Calculate EMI <span aria-hidden="true">&#8594;</span></button><button class="secondary" type="reset">Reset</button></div>
+        </form>
+      </div>
+      <div class="results-panel" aria-live="polite"><div class="results-top"><div class="overline">YOUR REPAYMENT SUMMARY</div><h3>Here's the breakdown.</h3><p>A clearer picture of your loan, at a glance.</p></div><div class="monthly"><span>MONTHLY EMI</span><div id="emi">&#2352;&#2369; 0.00</div><small>Estimated amount you pay each month</small></div><div class="result-row"><span><i class="legend principal"></i>Principal amount</span><strong id="principal">&#2352;&#2369; 0.00</strong></div><div class="result-row"><span><i class="legend interest"></i>Total interest</span><strong id="interest">&#2352;&#2369; 0.00</strong></div><div class="result-row total"><span>Total payment</span><strong id="total">&#2352;&#2369; 0.00</strong></div><div class="result-note"><span aria-hidden="true">&#9432;</span><p>Estimates are for planning purposes. Actual payments may vary by lender.</p></div></div>
+      <div class="growth-section emi-details">
+        <h3>Principal and interest</h3><p>Share of your total repayment.</p><div class="emi-chart-wrap"><div id="emi-chart" class="emi-chart" role="img" aria-label="Calculate to see the principal and interest shares"><span id="emi-chart-label">Calculate to see breakdown</span></div><div id="emi-chart-key" class="emi-chart-key">Your repayment shares will appear here.</div></div>
+        <h3>Yearly repayment breakdown</h3><p>Principal and interest paid each year, with the remaining balance.</p><div class="table-scroll"><table><thead><tr><th scope="col">Year</th><th scope="col">Principal</th><th scope="col">Interest</th><th scope="col">Payment</th><th scope="col">Balance</th></tr></thead><tbody id="emi-yearly"><tr><td colspan="5">Calculate to see your yearly breakdown.</td></tr></tbody></table></div><button type="button" class="secondary emi-more" id="emi-yearly-more" hidden>Show more years</button>
+        <h3>Monthly repayment schedule</h3><p>Estimates use unrounded amounts; displayed values are rounded to two decimal places.</p><div class="table-scroll"><table><thead><tr><th scope="col">Month</th><th scope="col">Principal</th><th scope="col">Interest</th><th scope="col">Payment</th><th scope="col">Balance</th></tr></thead><tbody id="emi-monthly"><tr><td colspan="5">Calculate to see your monthly schedule.</td></tr></tbody></table></div><button type="button" class="secondary emi-more" id="emi-monthly-more" hidden>Show more months</button>
+        <div class="emi-formula"><h3>How EMI is calculated</h3><p>EMI = P &times; r &times; (1 + r)<sup>n</sup> / ((1 + r)<sup>n</sup> &minus; 1), where P is the loan principal, r is the monthly interest rate (annual rate &divide; 12 &divide; 100), and n is the number of monthly payments. At 0% interest, EMI = P &divide; n.</p><p>Each month&rsquo;s interest is the opening balance &times; r; the rest of the payment reduces the principal. The calculation assumes a fixed rate and equal monthly payments, excluding fees.</p></div>
+        <div class="emi-formula">
+          <h3>How to use this loan EMI calculator</h3>
+          <p>Enter the amount you intend to borrow in Nepalese rupees, the annual interest rate and the loan duration in months or years. Select Calculate EMI to see your estimated monthly payment, total interest and total repayment. Use the chart and repayment schedules to see how principal and interest change over time.</p>
+          <p>Use it as a bank EMI calculator to compare offers using each lender&rsquo;s quoted rate and term. It can also help you estimate payments for home, car, bike and personal loans in Nepal. Enter the loan amount after your down payment, rather than the full purchase price.</p>
+        </div>
+        <div class="emi-formula">
+          <h3>Loan EMI examples in NPR</h3>
+          <p>These illustrations assume a fixed annual rate, equal monthly payments and a reducing balance. They exclude fees and other charges; rates are examples, not current bank offers. Amounts are rounded to two decimal places.</p>
+          <div class="table-scroll"><table><thead><tr><th scope="col">Example</th><th scope="col">Loan amount</th><th scope="col">Annual rate</th><th scope="col">Term</th><th scope="col">Monthly EMI</th><th scope="col">Total interest</th></tr></thead><tbody>
+            <tr><td>Home loan</td><td>NPR 50,00,000</td><td>10%</td><td>20 years</td><td>NPR 48,251.08</td><td>NPR 65,80,259.74</td></tr>
+            <tr><td>Car loan</td><td>NPR 20,00,000</td><td>10%</td><td>7 years</td><td>NPR 33,202.37</td><td>NPR 7,88,998.92</td></tr>
+            <tr><td>Bike loan</td><td>NPR 3,00,000</td><td>12%</td><td>3 years</td><td>NPR 9,964.29</td><td>NPR 58,714.55</td></tr>
+          </tbody></table></div>
+        </div>
+        <div class="emi-formula">
+          <h3>Frequently asked questions</h3>
+          <h4>What is an EMI?</h4><p>An equated monthly installment (EMI) is a regular monthly loan payment covering interest and principal. With a fixed rate and equal payments, the interest portion generally falls as the outstanding principal is repaid.</p>
+          <h4>Can I use this as a home loan EMI calculator in Nepal?</h4><p>Yes. Enter the amount you need to borrow, the lender&rsquo;s annual rate and the repayment term. Compare the estimate with the lender&rsquo;s schedule and include fees, insurance and any other charges in your budget.</p>
+          <h4>Can I calculate car, bike or personal loan payments?</h4><p>Yes. This calculator works for car, bike and personal loans when their repayments follow the fixed-rate, reducing-balance assumptions described above. Use the actual borrowed amount and quoted loan term for each offer.</p>
+          <h4>Will my bank&rsquo;s EMI match this estimate?</h4><p>It may differ. A bank may use a floating rate, different interest calculation or payment dates, fees, insurance or rounding. Ask your lender for its repayment schedule and full loan costs.</p>
+          <h4>Does a longer loan term reduce the EMI?</h4><p>For the same loan amount and positive fixed interest rate, a longer term generally reduces the monthly payment but increases total interest. Try different terms to compare both figures.</p>
+        </div>
+      </div>
+    </section>
+
+<section class="container info-section" aria-labelledby="related-title"><div><h2 id="related-title">Explore more calculators</h2></div><div><p>Plan your finances with the <a href="index.html#budget-calculator">Personal Budget Calculator</a>, <a href="index.html#savings-calculator">Savings Calculator</a> and <a href="index.html#fd-calculator">Fixed Deposit Calculator</a>.</p><h2>Financial disclaimer</h2><p>This calculator provides estimates for general information and planning, not financial advice or a loan offer. It assumes a fixed interest rate and equal monthly payments on a reducing balance and excludes fees, insurance, taxes and other charges. Actual lender terms, rates and payment schedules may differ. Confirm the full cost and repayment schedule with your lender before borrowing.</p></div></section>
+</main>
+<footer><div class="container footer-inner"><span>&copy; PaisaTools</span><nav aria-label="Footer navigation"><a href="index.html">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="disclaimer.html">Disclaimer</a></nav></div></footer>
+<script>
+﻿"use strict";
+
+function calculateLoan(amount, annualRate, months) {
+  if (!Number.isFinite(amount) || amount <= 0 || !Number.isFinite(annualRate) || annualRate < 0 || !Number.isSafeInteger(months) || months <= 0) {
+    throw new Error("Enter a loan amount greater than zero, a non-negative interest rate, and a whole number of months greater than zero.");
+  }
+  const rate = annualRate / 1200;
+  // This form avoids overflowing the compound growth factor on long loans.
+  const emi = rate === 0 ? amount / months : amount * rate / -Math.expm1(-months * Math.log1p(rate));
+  const total = emi * months;
+  const interest = Math.max(0, total - amount);
+  if (![emi, total, interest].every(Number.isFinite)) throw new Error("These values are too large to calculate. Please enter smaller values.");
+  return { emi, interest, total };
+}
+
+// Remaining balance after payments, without evaluating large compound powers.
+function loanBalance(amount, annualRate, months, paid) {
+  if (paid <= 0) return amount;
+  if (paid >= months) return 0;
+  const rate = annualRate / 1200;
+  if (rate === 0) return amount * (months - paid) / months;
+  const log = Math.log1p(rate);
+  return amount * (-Math.expm1(-(months - paid) * log)) / (-Math.expm1(-months * log));
+}
+
+if (typeof document !== "undefined") {
+  const form = document.getElementById("emi-form");
+  const error = document.getElementById("error");
+  const outputs = ["emi", "principal", "interest", "total"];
+  const format = value => `\u0930\u0941 ${new Intl.NumberFormat("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(value)}`;
+  const clearResults = () => outputs.forEach(id => { document.getElementById(id).textContent = format(0); });
+  const chart = document.getElementById("emi-chart");
+  const chartLabel = document.getElementById("emi-chart-label");
+  const chartKey = document.getElementById("emi-chart-key");
+  let loanDetails = null;
+  const pages = { monthly: 0, yearly: 0 };
+  const clearDetails = () => {
+    loanDetails = null; chart.style.removeProperty("--principal-share");
+    chart.setAttribute("aria-label", "Calculate to see the principal and interest shares");
+    chartLabel.textContent = "Calculate to see breakdown"; chartKey.textContent = "Your repayment shares will appear here.";
+    ["monthly", "yearly"].forEach(kind => {
+      const body = document.getElementById("emi-" + kind); body.replaceChildren();
+      const row = body.insertRow(), cell = row.insertCell(); cell.colSpan = 5;
+      cell.textContent = "Calculate to see your " + (kind === "monthly" ? "monthly schedule." : "yearly breakdown.");
+      document.getElementById("emi-" + kind + "-more").hidden = true; pages[kind] = 0;
+    });
+  };
+  const appendRows = kind => {
+    const { amount, rate, months, result } = loanDetails;
+    const yearly = kind === "yearly", count = yearly ? Math.ceil(months / 12) : months;
+    const body = document.getElementById("emi-" + kind), end = Math.min(count, pages[kind] + (yearly ? 20 : 120));
+    const fragment = document.createDocumentFragment();
+    for (let i = pages[kind]; i < end; i++) {
+      const start = yearly ? i * 12 : i, finish = yearly ? Math.min(months, (i + 1) * 12) : i + 1;
+      const opening = loanBalance(amount, rate, months, start), balance = loanBalance(amount, rate, months, finish);
+      const principal = Math.max(0, opening - balance), payment = result.emi * (finish - start);
+      const interest = Math.max(0, payment - principal), row = document.createElement("tr");
+      [i + 1, format(principal), format(interest), format(payment), format(balance)].forEach(value => {
+        const cell = document.createElement("td"); cell.textContent = value; row.append(cell);
+      });
+      fragment.append(row);
+    }
+    body.append(fragment); pages[kind] = end; document.getElementById("emi-" + kind + "-more").hidden = end >= count;
+  };
+  ["monthly", "yearly"].forEach(kind => document.getElementById("emi-" + kind + "-more").addEventListener("click", () => appendRows(kind)));
+  const showDetails = (amount, rate, months, result) => {
+    clearDetails(); loanDetails = { amount, rate, months, result };
+    const share = amount / result.total * 100;
+    chart.style.setProperty("--principal-share", share + "%"); chartLabel.textContent = share.toFixed(1) + "% principal";
+    chartKey.textContent = "Principal: " + format(amount) + " (" + share.toFixed(1) + "%) | Interest: " + format(result.interest) + " (" + (100 - share).toFixed(1) + "%)";
+    chart.setAttribute("aria-label", chartKey.textContent);
+    ["monthly", "yearly"].forEach(kind => { document.getElementById("emi-" + kind).replaceChildren(); appendRows(kind); });
+  };
+  const durationUnit = document.getElementById("duration-unit");
+  const duration = document.getElementById("duration");
+  // Duration ranges are always expressed in whole months, regardless of the displayed unit.
+  const sliderPairs = ["amount", "rate", "duration"].map(id => [document.getElementById(id), document.getElementById(id + "-slider")]);
+  const syncSlider = (field, slider) => {
+    if (field.value === "") return;
+    let value = Number(field.value);
+    if (field === duration && durationUnit.value === "years") value *= 12;
+    if (!Number.isFinite(value) || value < Number(slider.min)) return;
+    const step = Number(slider.step);
+    const nearest = Math.round((value - Number(slider.min)) / step) * step + Number(slider.min);
+    if (nearest > Number(slider.max)) slider.max = nearest;
+    slider.value = nearest;
+  };
+  sliderPairs.forEach(([field, slider]) => {
+    field.addEventListener("input", () => syncSlider(field, slider));
+    slider.addEventListener("input", () => {
+      const value = Number(slider.value);
+      field.value = field === duration && durationUnit.value === "years"
+        ? Number((value / 12).toFixed(10)) : value;
+    });
+  });
+  let previousUnit = durationUnit.value;
+  durationUnit.addEventListener("change", () => {
+    if (duration.value !== "") {
+      const value = Number(duration.value);
+      if (Number.isFinite(value)) {
+        const converted = previousUnit === "months" ? value / 12 : value * 12;
+        duration.value = previousUnit === "years" && Math.abs(converted - Math.round(converted)) < 1e-8
+          ? Math.round(converted) : Number(converted.toFixed(10));
+      }
+    }
+    previousUnit = durationUnit.value;
+    duration.min = previousUnit === "years" ? 0 : 1;
+    syncSlider(duration, document.getElementById("duration-slider"));
+  });
+  form.addEventListener("submit", event => {
+    event.preventDefault();
+    const fields = ["amount", "rate", "duration"].map(id => document.getElementById(id));
+    try {
+      if (fields.some(field => field.value.trim() === "" || !field.validity.valid)) throw new Error("Enter a loan amount greater than zero, a non-negative interest rate, and a whole number of months greater than zero.");
+      const [amount, rate, durationValue] = fields.map(field => Number(field.value));
+      const rawMonths = durationValue * (durationUnit.value === "years" ? 12 : 1);
+      const months = Math.abs(rawMonths - Math.round(rawMonths)) < 1e-8 ? Math.round(rawMonths) : rawMonths;
+      const result = calculateLoan(amount, rate, months);
+      document.getElementById("emi").textContent = format(result.emi);
+      document.getElementById("principal").textContent = format(amount);
+      document.getElementById("interest").textContent = format(result.interest);
+      document.getElementById("total").textContent = format(result.total);
+      showDetails(amount, rate, months, result);
+      error.textContent = "";
+    } catch (err) {
+      clearResults(); clearDetails();
+      error.textContent = err.message;
+    }
+  });
+  form.addEventListener("reset", () => {
+    error.textContent = ""; clearResults(); clearDetails();
+    setTimeout(() => {
+      previousUnit = "months"; duration.min = 1;
+      const slider = document.getElementById("duration-slider");
+      slider.min = 1; slider.max = 360; slider.step = 1;
+      sliderPairs.forEach(([field, range]) => { range.value = range.min; });
+    }, 0);
+  });
+
+}
+</script>
+</body>
+</html>
