@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fixed Deposit Calculator Nepal: Estimate FD Maturity in NPR | PaisaTools</title>
+<meta name="description" content="Use the Fixed Deposit Calculator Nepal to estimate interest and maturity in NPR. Compare deposit amounts, annual rates, durations and compounding frequencies.">
+<link rel="canonical" href="https://oneilgrg777-cloud.github.io/paisatools/fixed-deposit-calculator.html">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+<script src="analytics.js" defer></script>
+</head>
+<body>
+<header class="site-header"><div class="container header-inner"><a class="brand" href="index.html" aria-label="PaisaTools home"><span class="brand-mark">&#2352;&#2369;</span><span>Paisa<span class="brand-green">Tools</span><small>SMARTER MONEY DECISIONS</small></span></a><nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="index.html#tools">All calculators</a><a href="index.html#savings-calculator">Savings calculator</a></nav></div></header>
+<main>
+<div class="hero container"><div class="eyebrow">PLAN YOUR DEPOSIT</div><h1>Fixed Deposit Calculator Nepal</h1><p>Estimate the interest and maturity value of a fixed deposit in Nepalese rupees using your chosen rate, term and compounding frequency.</p></div>
+    <section id="fd-calculator" class="calculator container fd-calculator" aria-labelledby="fd-title">
+      <div class="form-panel"><div class="section-heading"><div><div class="overline">YOUR DEPOSIT DETAILS</div><h2 id="fd-title">Fixed Deposit Calculator Nepal</h2><p>Estimate how your deposit could grow in NPR.</p></div><span class="heading-icon" aria-hidden="true">%</span></div>
+        <form id="fd-form" novalidate>
+          <div class="field"><label for="fd-amount">Deposit amount</label><div class="input-wrap"><span>&#2352;&#2369;</span><input id="fd-amount" type="number" inputmode="decimal" min="0" step="any" placeholder="e.g. 100,000" required></div></div>
+          <div class="field"><label for="fd-rate">Annual interest rate</label><div class="input-wrap suffix"><input id="fd-rate" type="number" inputmode="decimal" min="0" step="any" placeholder="e.g. 7" required><span>% per year</span></div></div>
+          <div class="field"><label for="fd-years">Deposit duration</label><div class="input-wrap suffix"><input id="fd-years" type="number" inputmode="decimal" min="0" step="any" placeholder="e.g. 2" required><span>years</span></div></div>
+          <div class="field"><label for="fd-frequency">Compounding frequency</label><div class="input-wrap"><select id="fd-frequency"><option value="1">Annually</option><option value="2">Half-yearly</option><option value="4" selected>Quarterly</option><option value="12">Monthly</option></select></div><small>Uses compound interest for the full duration, including fractional periods.</small></div>
+          <p id="fd-error" class="error" role="alert"></p><div class="actions"><button class="primary" type="submit">Calculate deposit <span aria-hidden="true">&#8594;</span></button><button class="secondary" type="reset">Reset</button></div>
+        </form>
+      </div>
+      <div class="results-panel" aria-live="polite"><div class="results-top"><div class="overline">YOUR DEPOSIT SUMMARY</div><h3>See your maturity value.</h3><p>An estimate of your deposit and interest.</p></div><div class="monthly"><span>MATURITY AMOUNT</span><div id="fd-maturity">&#2352;&#2369; 0.00</div><small>Estimated value at the end of the deposit term</small></div><div class="result-row"><span><i class="legend principal"></i>Deposit amount</span><strong id="fd-principal">&#2352;&#2369; 0.00</strong></div><div class="result-row"><span><i class="legend interest"></i>Total interest earned</span><strong id="fd-interest">&#2352;&#2369; 0.00</strong></div><div class="result-note"><span aria-hidden="true">&#9432;</span><p>Estimates exclude taxes and fees. Actual returns and compounding rules may vary by bank.</p></div></div>
+      <div class="growth-section">
+        <div class="emi-formula">
+          <h3>What is a fixed deposit?</h3>
+          <p>A fixed deposit (FD) places a lump sum with a bank or financial institution for an agreed term. In Nepal, deposit offers can differ by institution, term, interest payment schedule and conditions for withdrawing early. At maturity, the amount payable depends on the deposit agreement and the interest and deductions that apply.</p>
+          <p>Use this FD Calculator Nepal to compare hypothetical deposits in NPR. Enter the annual rate and compounding frequency relevant to the offer you are considering; the calculator estimates interest that remains invested until maturity. Check the institution&rsquo;s published terms before making a decision.</p>
+        </div>
+        <div class="emi-formula">
+          <h3>How to use the fixed deposit interest calculator</h3>
+          <ol>
+            <li>Enter a deposit amount greater than zero in NPR.</li>
+            <li>Enter the annual interest rate as a percentage, using zero or a positive rate from the offer you want to compare.</li>
+            <li>Enter a duration greater than zero in years. For example, use 0.5 for six months.</li>
+            <li>Choose annual, half-yearly, quarterly or monthly compounding, then select Calculate deposit.</li>
+            <li>Review the estimated interest and maturity amount, before tax and fees. Change the inputs to compare another scenario.</li>
+          </ol>
+        </div>
+        <div class="emi-formula">
+          <h3>Fixed deposit maturity formula</h3>
+          <p>Maturity amount = P &times; (1 + r / n)<sup>n &times; t</sup>. Interest earned = maturity amount &minus; P.</p>
+          <p>P is the deposit in NPR, r is the annual interest rate divided by 100, n is the number of compounding periods per year, and t is the duration in years. This FD Maturity Calculator applies the exponent to the full duration, including fractional compounding periods. It assumes a constant rate, no additional deposits or withdrawals, and all interest reinvested until maturity. At 0% interest, maturity equals the original deposit.</p>
+          <p>The estimate excludes taxes, fees and early-withdrawal adjustments. It does not model periodic interest payouts, changing rates or a bank&rsquo;s day-count and partial-period rules. The amount actually paid may therefore differ; confirm the calculation and terms with the institution.</p>
+        </div>
+        <div class="emi-formula">
+          <h3>Fixed deposit examples in NPR</h3>
+          <p>These are hypothetical rates, not bank offers. Amounts are rounded to two decimal places and exclude tax and fees.</p>
+          <div class="table-scroll"><table><thead><tr><th scope="col">Deposit</th><th scope="col">Annual rate</th><th scope="col">Duration</th><th scope="col">Compounding</th><th scope="col">Interest</th><th scope="col">Maturity</th></tr></thead><tbody>
+            <tr><td>NPR 100,000</td><td>7%</td><td>1 year</td><td>Annually</td><td>NPR 7,000.00</td><td>NPR 107,000.00</td></tr>
+            <tr><td>NPR 200,000</td><td>6%</td><td>2 years</td><td>Quarterly</td><td>NPR 25,298.52</td><td>NPR 225,298.52</td></tr>
+            <tr><td>NPR 500,000</td><td>8%</td><td>3 years</td><td>Monthly</td><td>NPR 135,118.53</td><td>NPR 635,118.53</td></tr>
+          </tbody></table></div>
+        </div>
+        <div class="emi-formula">
+          <h3>Frequently asked questions</h3>
+          <h4>What is a fixed deposit in Nepal?</h4><p>It is a deposit placed with a bank or financial institution for an agreed period under specified interest and withdrawal terms. Compare the institution&rsquo;s conditions, including how and when interest is paid, before committing your money.</p>
+          <h4>How is fixed deposit interest calculated?</h4><p>Interest depends on the principal, annual rate, duration and calculation method. This Fixed Deposit Interest Calculator assumes interest is reinvested at the selected frequency; a product that pays interest out separately may produce a different maturity amount.</p>
+          <h4>Is fixed deposit interest taxable in Nepal?</h4><p>FD interest can be subject to tax, and a bank may deduct tax at source. Treatment depends on your circumstances and applicable law. The estimate excludes tax; check the current rules with your bank or a tax professional.</p>
+          <h4>What is the minimum amount needed to open an FD?</h4><p>Minimum deposits can differ by institution and product. Ask the provider for its current minimum and eligibility requirements. This calculator accepts any positive deposit and does not check a bank&rsquo;s minimum.</p>
+          <h4>Can I withdraw a fixed deposit before maturity?</h4><p>Early withdrawal depends on the deposit agreement. It may reduce the interest payable or involve charges. Ask the provider about its conditions; this calculator assumes the deposit remains in place for the full term.</p>
+          <h4>What is the maturity amount?</h4><p>It is the amount due at the end of the term under the deposit terms. Here it is the original deposit plus estimated reinvested interest, before tax and fees. Actual payouts can differ when interest is paid separately or other conditions apply.</p>
+        </div>
+      </div>
+    </section>
+
+<section class="container info-section" aria-labelledby="related-title"><div><h2 id="related-title">Explore more calculators</h2></div><div><p>Plan regular investments with the <a href="sip-calculator.html">SIP Calculator Nepal</a>, explore savings with the <a href="index.html#savings-calculator">Savings Calculator</a>, or estimate repayments with the <a href="emi-calculator.html">EMI Calculator Nepal</a>.</p><h2>Financial disclaimer</h2><p>This calculator provides estimates for general information and planning, not financial advice or a deposit offer. It assumes a constant rate and reinvested interest and excludes tax, fees and early-withdrawal adjustments. Actual interest, compounding and payouts depend on the institution's terms. Confirm the full conditions and applicable deductions with your provider before depositing money.</p></div></section>
+</main>
+<footer><div class="container footer-inner"><span>&copy; PaisaTools</span><nav aria-label="Footer navigation"><a href="index.html">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="disclaimer.html">Disclaimer</a></nav></div></footer>
+<script>
+"use strict";
+function calculateFixedDeposit(amount, annualRate, years, frequency) {
+  if (!Number.isFinite(amount) || amount <= 0 || !Number.isFinite(annualRate) || annualRate < 0 || !Number.isFinite(years) || years <= 0 || ![1, 2, 4, 12].includes(frequency)) {
+    throw new Error("Enter a deposit greater than zero, a non-negative interest rate, a duration greater than zero, and a valid compounding frequency.");
+  }
+  const growth = Math.expm1(years * frequency * Math.log1p(annualRate / (100 * frequency)));
+  const interest = amount * growth;
+  const maturity = amount + interest;
+  if (![interest, maturity].every(Number.isFinite)) throw new Error("These values are too large to calculate. Please enter smaller values.");
+  return { interest, maturity };
+}
+
+
+if (typeof document !== "undefined") {
+  const format = value => `\u0930\u0941 ${new Intl.NumberFormat("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(value)}`;
+  const fdForm = document.getElementById("fd-form");
+  const fdError = document.getElementById("fd-error");
+  const clearFd = () => ["fd-maturity", "fd-principal", "fd-interest"].forEach(id => { document.getElementById(id).textContent = format(0); });
+  fdForm.addEventListener("submit", event => {
+    event.preventDefault();
+    const fields = ["fd-amount", "fd-rate", "fd-years", "fd-frequency"].map(id => document.getElementById(id));
+    try {
+      if (fields.some(field => field.value.trim() === "" || !field.validity.valid)) throw new Error("Enter a deposit greater than zero, a non-negative interest rate, a duration greater than zero, and a valid compounding frequency.");
+      const [amount, rate, years, frequency] = fields.map(field => Number(field.value));
+      const result = calculateFixedDeposit(amount, rate, years, frequency);
+      document.getElementById("fd-principal").textContent = format(amount);
+      document.getElementById("fd-interest").textContent = format(result.interest);
+      document.getElementById("fd-maturity").textContent = format(result.maturity);
+      fdError.textContent = "";
+    } catch (err) {
+      clearFd();
+      fdError.textContent = err.message;
+    }
+  });
+  fdForm.addEventListener("reset", () => { fdError.textContent = ""; clearFd(); });
+}
+</script>
+</body>
+</html>
