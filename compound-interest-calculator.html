@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Compound Interest Calculator Nepal: Investment Growth in NPR | PaisaTools</title>
+<meta name="description" content="Use the Compound Interest Calculator Nepal to estimate investment growth in NPR and compare interest rates, terms and compounding frequencies.">
+<link rel="canonical" href="https://oneilgrg777-cloud.github.io/paisatools/compound-interest-calculator.html">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+<script src="analytics.js" defer></script>
+</head>
+<body>
+<header class="site-header"><div class="container header-inner"><a class="brand" href="index.html" aria-label="PaisaTools home"><span class="brand-mark">&#2352;&#2369;</span><span>Paisa<span class="brand-green">Tools</span><small>SMARTER MONEY DECISIONS</small></span></a><nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="index.html#tools">All calculators</a><a href="savings-calculator.html">Savings calculator</a></nav></div></header>
+<main>
+<div class="hero container"><div class="eyebrow">PLAN YOUR INVESTMENT</div><h1>Compound Interest Calculator Nepal</h1><p>Estimate how a starting amount in Nepalese rupees could grow with compound interest over time.</p></div>
+    <section id="compound-calculator" class="calculator container compound-calculator" aria-labelledby="compound-title">
+      <div class="form-panel"><div class="section-heading"><div><div class="overline">YOUR INVESTMENT DETAILS</div><h2 id="compound-title">Compound Interest Calculator Nepal</h2><p>Explore how interest can grow your investment.</p></div><span class="heading-icon" aria-hidden="true">%</span></div>
+        <form id="compound-form" novalidate>
+          <div class="field"><label for="compound-principal">Principal amount</label><div class="input-wrap"><span>&#2352;&#2369;</span><input id="compound-principal" type="number" inputmode="decimal" min="0" step="any" placeholder="e.g. 100,000" required></div></div>
+          <div class="field"><label for="compound-rate">Annual interest rate</label><div class="input-wrap suffix"><input id="compound-rate" type="number" inputmode="decimal" min="0" step="any" placeholder="e.g. 8" required><span>% per year</span></div></div>
+          <div class="field"><label for="compound-years">Investment duration</label><div class="input-wrap suffix"><input id="compound-years" type="number" inputmode="numeric" min="1" max="100" step="1" placeholder="e.g. 10" required><span>years</span></div><small>Enter a whole number of years, from 1 to 100</small></div>
+          <div class="field"><label for="compound-frequency">Compounding frequency</label><div class="input-wrap"><select id="compound-frequency"><option value="12">Monthly</option><option value="4" selected>Quarterly</option><option value="2">Half-yearly</option><option value="1">Annually</option></select></div></div>
+          <p id="compound-error" class="error" role="alert"></p><div class="actions"><button class="primary" type="submit">Calculate interest <span aria-hidden="true">&#8594;</span></button><button class="secondary" type="reset">Reset</button></div>
+        </form>
+      </div>
+      <div class="results-panel" aria-live="polite"><div class="results-top"><div class="overline">YOUR INVESTMENT SUMMARY</div><h3>See your investment grow.</h3><p>An estimate based on a fixed interest rate.</p></div><div class="monthly"><span>FINAL INVESTMENT VALUE</span><div id="compound-final">&#2352;&#2369; 0.00</div><small>Estimated value at the end of the investment period</small></div><div class="result-row"><span><i class="legend principal"></i>Principal amount</span><strong id="compound-original">&#2352;&#2369; 0.00</strong></div><div class="result-row"><span><i class="legend interest"></i>Total interest earned</span><strong id="compound-interest">&#2352;&#2369; 0.00</strong></div><div class="result-note"><span aria-hidden="true">&#9432;</span><p>Estimates assume a constant rate and exclude taxes and fees.</p></div></div>
+      <div class="growth-section"><h3>Year-by-year growth</h3><p>Balances and total interest at the end of each year.</p><div class="table-scroll"><table><thead><tr><th scope="col">Year</th><th scope="col">Interest earned</th><th scope="col">Investment value</th></tr></thead><tbody id="compound-growth"><tr><td colspan="3">Calculate to see your annual breakdown.</td></tr></tbody></table></div></div>
+      <div class="growth-section">
+        <div class="emi-formula">
+          <h3>What is compound interest?</h3>
+          <p>Compound interest is interest calculated on your original amount and on interest already added to it. The Compound Interest Calculator Nepal estimates how one starting amount in NPR could grow when interest is reinvested over time.</p>
+          <p>Use this investment growth calculator to compare assumed rates, terms and compounding frequencies, and review the estimated balance at the end of each year. It is a planning estimate, not a guaranteed return.</p>
+        </div>
+        <div class="emi-formula">
+          <h3>How to use the calculator</h3>
+          <ol>
+            <li>Enter a principal amount greater than zero in NPR.</li>
+            <li>Enter a non-negative annual interest rate as a percentage. Use 0 to model no interest.</li>
+            <li>Enter a whole number of years from 1 to 100.</li>
+            <li>Choose monthly, quarterly, half-yearly or annual compounding.</li>
+            <li>Select Calculate interest to see the estimated final value, total interest and year-by-year growth. Change an input to compare another scenario.</li>
+          </ol>
+        </div>
+        <div class="emi-formula">
+          <h3>Compound interest formula</h3>
+          <p>Final value = P &times; (1 + r / n)<sup>n &times; t</sup>. Total interest = final value &minus; P.</p>
+          <p>P is the starting principal in NPR, r is the annual percentage rate divided by 100, n is the number of compounding periods per year, and t is the number of years. Choose monthly to use this as a monthly compound interest calculator (n = 12), or choose quarterly (4), half-yearly (2) or annually (1). The year-by-year table applies the same formula at the end of each year. At 0% interest, the final value equals the principal.</p>
+          <p>The estimate assumes a constant annual rate, interest reinvested at each compounding period and no additional deposits or withdrawals. Results exclude taxes and fees and are not adjusted for inflation. Actual rates and product terms can change; a provider may calculate or pay interest differently. Taxes and charges can reduce what you keep, so check the applicable rules and the provider&rsquo;s terms.</p>
+        </div>
+        <div class="emi-formula">
+          <h3>Simple interest vs compound interest</h3>
+          <p>Simple interest is calculated on the original principal only. Compound interest also earns interest on previously added interest. For example, NPR 100,000 at a hypothetical 7% for two years earns NPR 14,000 in simple interest, compared with NPR 14,490 when compounded annually, before tax and fees.</p>
+        </div>
+        <div class="emi-formula">
+          <h3>Compound interest examples in NPR</h3>
+          <p>These hypothetical rates illustrate the formula and are not current bank offers. Values are rounded to two decimal places and exclude tax and fees.</p>
+          <div class="table-scroll"><table><thead><tr><th scope="col">Principal</th><th scope="col">Annual rate</th><th scope="col">Period</th><th scope="col">Compounding</th><th scope="col">Interest</th><th scope="col">Final value</th></tr></thead><tbody>
+            <tr><td>NPR 100,000</td><td>7%</td><td>2 years</td><td>Annually</td><td>NPR 14,490.00</td><td>NPR 114,490.00</td></tr>
+            <tr><td>NPR 200,000</td><td>6%</td><td>3 years</td><td>Quarterly</td><td>NPR 39,123.63</td><td>NPR 239,123.63</td></tr>
+            <tr><td>NPR 500,000</td><td>8%</td><td>5 years</td><td>Monthly</td><td>NPR 244,922.85</td><td>NPR 744,922.85</td></tr>
+          </tbody></table></div>
+        </div>
+        <div class="emi-formula">
+          <h3>Frequently asked questions</h3>
+          <h4>How does compounding frequency affect the result?</h4><p>For the same positive annual rate and period, more frequent compounding produces a higher estimate because interest is added to the balance more often. Compare the available frequencies using your provider&rsquo;s terms.</p>
+          <h4>What compound interest rate should I enter?</h4><p>Enter the annual rate relevant to your deposit or investment. Rates vary by provider and product and may change, so check the current offer and its terms.</p>
+          <h4>Can I add monthly savings to this calculation?</h4><p>This calculator models one starting amount without additional deposits. To estimate regular monthly deposits, use the <a href="savings-calculator.html">Savings Calculator</a>.</p>
+          <h4>What happens at 0% interest?</h4><p>No interest is earned and the final value stays equal to your original principal for every year shown.</p>
+          <h4>Does the estimate include taxes and fees?</h4><p>No. Interest and final value are shown before taxes and fees, which can reduce your actual return. Check the applicable tax treatment and provider charges.</p>
+        </div>
+        <div class="emi-formula"><h3>Explore related calculators</h3><p>Plan regular contributions with the <a href="savings-calculator.html">Savings Calculator</a> or estimate a term deposit using the <a href="fixed-deposit-calculator.html">Fixed Deposit Calculator</a>.</p></div>
+      </div>
+    </section>
+
+<section class="container info-section" aria-labelledby="related-title"><div><h2 id="related-title">Explore more calculators</h2></div><div><p>Plan monthly deposits with the <a href="savings-calculator.html">Savings Calculator</a>, estimate a term deposit with the <a href="fixed-deposit-calculator.html">Fixed Deposit Calculator</a>, or explore regular investments with the <a href="sip-calculator.html">SIP Calculator Nepal</a>.</p><h2>Financial disclaimer</h2><p>This calculator provides estimates for general information and planning, not financial or investment advice. It assumes a constant rate, reinvested interest and no additional deposits or withdrawals, and excludes taxes, fees and inflation. Actual rates, returns and product terms may differ. Check your provider's terms and consider qualified advice before making a decision.</p></div></section>
+</main>
+<footer><div class="container footer-inner"><span>&copy; PaisaTools</span><nav aria-label="Footer navigation"><a href="index.html">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="disclaimer.html">Disclaimer</a></nav></div></footer>
+<script>
+"use strict";
+function calculateCompound(principal, annualRate, years, frequency) {
+  if (!Number.isFinite(principal) || principal <= 0 || !Number.isFinite(annualRate) || annualRate < 0 || !Number.isInteger(years) || years < 1 || years > 100 || ![1, 2, 4, 12].includes(frequency)) {
+    throw new Error("Enter a principal greater than zero, a non-negative rate, a whole number of years from 1 to 100, and a valid frequency.");
+  }
+  const growth = [];
+  for (let year = 1; year <= years; year++) {
+    const interest = principal * Math.expm1(year * frequency * Math.log1p(annualRate / (100 * frequency)));
+    const value = principal + interest;
+    if (!Number.isFinite(interest) || !Number.isFinite(value)) throw new Error("These values are too large to calculate. Please enter smaller values.");
+    growth.push({ year, interest, value });
+  }
+  const last = growth[growth.length - 1];
+  return { interest: last.interest, finalValue: last.value, growth };
+}
+
+
+if (typeof document !== "undefined") {
+  const format = value => `\u0930\u0941 ${new Intl.NumberFormat("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(value)}`;
+  const compoundForm = document.getElementById("compound-form");
+  const compoundError = document.getElementById("compound-error");
+  const growthBody = document.getElementById("compound-growth");
+  const clearCompound = () => {
+    ["compound-final", "compound-original", "compound-interest"].forEach(id => { document.getElementById(id).textContent = format(0); });
+    growthBody.replaceChildren();
+    const row = growthBody.insertRow();
+    const cell = row.insertCell();
+    cell.colSpan = 3;
+    cell.textContent = "Calculate to see your annual breakdown.";
+  };
+  compoundForm.addEventListener("submit", event => {
+    event.preventDefault();
+    const fields = ["compound-principal", "compound-rate", "compound-years", "compound-frequency"].map(id => document.getElementById(id));
+    try {
+      if (fields.some(field => field.value.trim() === "" || !field.validity.valid)) throw new Error("Enter a principal greater than zero, a non-negative rate, a whole number of years from 1 to 100, and a valid frequency.");
+      const [principal, rate, years, frequency] = fields.map(field => Number(field.value));
+      const result = calculateCompound(principal, rate, years, frequency);
+      document.getElementById("compound-final").textContent = format(result.finalValue);
+      document.getElementById("compound-original").textContent = format(principal);
+      document.getElementById("compound-interest").textContent = format(result.interest);
+      growthBody.replaceChildren();
+      result.growth.forEach(item => {
+        const row = growthBody.insertRow();
+        [item.year, format(item.interest), format(item.value)].forEach(value => { row.insertCell().textContent = value; });
+      });
+      compoundError.textContent = "";
+    } catch (err) {
+      clearCompound();
+      compoundError.textContent = err.message;
+    }
+  });
+  compoundForm.addEventListener("reset", () => { compoundError.textContent = ""; clearCompound(); });
+}
+</script>
+</body>
+</html>
