@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Personal Budget Calculator Nepal: Plan Monthly Expenses in NPR | PaisaTools</title>
+<meta name="description" content="Plan your monthly budget in Nepalese rupees. Compare income and expenses, estimate savings or a shortfall, and explore a 50/30/20 guideline.">
+<link rel="canonical" href="https://oneilgrg777-cloud.github.io/paisatools/personal-budget-calculator.html">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+<script src="analytics.js" defer></script>
+</head>
+<body>
+<header class="site-header"><div class="container header-inner"><a class="brand" href="index.html" aria-label="PaisaTools home"><span class="brand-mark">&#2352;&#2369;</span><span>Paisa<span class="brand-green">Tools</span><small>SMARTER MONEY DECISIONS</small></span></a><nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="index.html#tools">All calculators</a><a href="savings-calculator.html">Savings Calculator</a></nav></div></header>
+<main>
+<div class="hero container"><div class="eyebrow">PLAN YOUR MONTHLY FINANCES</div><h1>Personal Budget Calculator Nepal</h1><p>Compare your monthly income and expenses in Nepalese rupees and plan for the future.</p></div>
+    <section id="budget-calculator" class="calculator container budget-calculator" aria-labelledby="budget-title">
+      <div class="form-panel"><div class="section-heading"><div><div class="overline">YOUR MONTHLY FINANCES</div><h2 id="budget-title">Personal Budget Calculator Nepal</h2><p>Enter your monthly income and expenses. Use zero where a category does not apply.</p></div><span class="heading-icon" aria-hidden="true">&#9638;</span></div>
+        <form id="budget-form" novalidate>
+          <div class="field"><label for="budget-income">Monthly income</label><div class="input-wrap"><span>&#2352;&#2369;</span><input id="budget-income" type="number" inputmode="decimal" min="0" step="any" required></div></div>
+          <div class="field"><label for="budget-housing">Housing</label><div class="input-wrap"><span>&#2352;&#2369;</span><input id="budget-housing" type="number" inputmode="decimal" min="0" step="any" required></div></div>
+          <div class="field"><label for="budget-food">Food</label><div class="input-wrap"><span>&#2352;&#2369;</span><input id="budget-food" type="number" inputmode="decimal" min="0" step="any" required></div></div>
+          <div class="field"><label for="budget-transportation">Transportation</label><div class="input-wrap"><span>&#2352;&#2369;</span><input id="budget-transportation" type="number" inputmode="decimal" min="0" step="any" required></div></div>
+          <div class="field"><label for="budget-healthcare">Healthcare</label><div class="input-wrap"><span>&#2352;&#2369;</span><input id="budget-healthcare" type="number" inputmode="decimal" min="0" step="any" required></div></div>
+          <div class="field"><label for="budget-education">Education</label><div class="input-wrap"><span>&#2352;&#2369;</span><input id="budget-education" type="number" inputmode="decimal" min="0" step="any" required></div></div>
+          <div class="field"><label for="budget-family">Family expenses</label><div class="input-wrap"><span>&#2352;&#2369;</span><input id="budget-family" type="number" inputmode="decimal" min="0" step="any" required></div></div>
+          <div class="field"><label for="budget-entertainment">Entertainment</label><div class="input-wrap"><span>&#2352;&#2369;</span><input id="budget-entertainment" type="number" inputmode="decimal" min="0" step="any" required></div></div>
+          <div class="field"><label for="budget-loans">Loan payments</label><div class="input-wrap"><span>&#2352;&#2369;</span><input id="budget-loans" type="number" inputmode="decimal" min="0" step="any" required></div></div>
+          <div class="field"><label for="budget-other">Other expenses</label><div class="input-wrap"><span>&#2352;&#2369;</span><input id="budget-other" type="number" inputmode="decimal" min="0" step="any" required></div></div>
+          <p id="budget-error" class="error" role="alert"></p><div class="actions"><button class="primary" type="submit">Calculate budget <span aria-hidden="true">&#8594;</span></button><button class="secondary" type="reset">Reset</button></div>
+        </form>
+      </div>
+      <div class="results-panel" aria-live="polite"><div class="results-top"><div class="overline">YOUR BUDGET SUMMARY</div><h3>See where you stand.</h3><p>Your monthly balance and projected annual result.</p></div><div class="monthly"><span>REMAINING MONTHLY BALANCE</span><div id="budget-balance">&#2352;&#2369; 0.00</div><small>Income minus monthly expenses; a negative amount is a shortfall</small></div>
+        <div class="result-row"><span>Total monthly expenses</span><strong id="budget-expenses">&#2352;&#2369; 0.00</strong></div><div class="result-row"><span>Savings rate</span><strong id="budget-rate">&#8212;</strong></div><div class="result-row"><span>Annual savings projection</span><strong id="budget-annual">&#2352;&#2369; 0.00</strong></div><div class="result-note"><span aria-hidden="true">&#9432;</span><p>Annual projection assumes the same income and expenses each month, without interest. A negative result represents an annual shortfall. Savings rate is unavailable when income is zero.</p></div>
+      </div>
+      <div class="growth-section"><h3>Monthly expense breakdown</h3><p>Each bar shows the category's share of total expenses.</p><div id="budget-chart" class="budget-chart"><p>Calculate to see your expense breakdown.</p></div>
+        <div class="budget-guideline"><h3>50/30/20 guideline</h3><p>A starting point for monthly after-tax income: 50% for needs, 30% for wants, and 20% for savings and debt repayment. Adjust to your circumstances; expense categories are not automatically classified.</p><div class="guideline-values"><span>Needs <strong id="budget-needs">&#8212;</strong></span><span>Wants <strong id="budget-wants">&#8212;</strong></span><span>Savings &amp; debt <strong id="budget-goal">&#8212;</strong></span></div></div>
+      </div>
+      <div class="growth-section">
+        <div class="emi-formula">
+          <h3>Plan your monthly budget in Nepal</h3>
+          <p>This Monthly Budget Calculator Nepal helps you compare income with household expenses in NPR. Use it as a Nepali Budget Planner to see a possible surplus or shortfall, explore spending categories and plan your next steps. The results reflect the amounts you enter, not a bank balance or a guaranteed savings outcome.</p>
+        </div>
+        <div class="emi-formula">
+          <h3>How to use the income and expense calculator</h3>
+          <ol>
+            <li>Enter your total monthly income in NPR. For the 50/30/20 guideline, use after-tax income.</li>
+            <li>Enter monthly amounts for housing, food, transportation, healthcare, education, family, entertainment, loan payments and other expenses. Use 0 for any category that does not apply.</li>
+            <li>Include irregular costs as a reasonable monthly estimate, and avoid counting the same expense twice.</li>
+            <li>Select Calculate budget to review total expenses, the remaining balance, savings rate, annual projection and expense breakdown.</li>
+            <li>Adjust the figures to compare scenarios. The 50/30/20 amounts are reference targets; the calculator does not classify your expenses into those groups.</li>
+          </ol>
+        </div>
+        <div class="emi-formula">
+          <h3>How the budget is calculated</h3>
+          <p>Monthly income is the total you enter. Monthly expenses are the sum of the nine expense categories. Remaining monthly balance = monthly income &minus; monthly expenses. A positive balance is a potential surplus for saving or other uses; a negative balance is a shortfall, not money saved.</p>
+          <p>Savings rate = (remaining monthly balance &divide; monthly income) &times; 100 when income is greater than zero. It can be negative when expenses exceed income and is unavailable when income is zero. The annual savings projection = remaining monthly balance &times; 12, assuming the same income and expenses each month with no interest; a negative projection is an annual shortfall.</p>
+          <p>The guideline amounts are 50%, 30% and 20% of the income entered. They do not subtract expenses or establish whether you meet those targets. Actual cash flow can vary with income, taxes, irregular bills and changes in spending.</p>
+        </div>
+        <div class="emi-formula">
+          <h3>Monthly budget examples in NPR</h3>
+          <p>These illustrative households each enter NPR 50,000 in monthly expenses: housing 15,000; food 10,000; transportation 5,000; healthcare 2,000; education 3,000; family 4,000; entertainment 2,000; loan payments 4,000; and other expenses 5,000. Annual figures assume these amounts and the stated income remain unchanged for 12 months.</p>
+          <div class="table-scroll"><table><thead><tr><th scope="col">Scenario</th><th scope="col">Monthly income</th><th scope="col">Monthly expenses</th><th scope="col">Monthly balance</th><th scope="col">Savings rate</th><th scope="col">Annual projection</th></tr></thead><tbody>
+            <tr><td>Surplus</td><td>NPR 60,000</td><td>NPR 50,000</td><td>NPR 10,000</td><td>16.67%</td><td>NPR 120,000</td></tr>
+            <tr><td>Deficit</td><td>NPR 40,000</td><td>NPR 50,000</td><td>&minus;NPR 10,000</td><td>&minus;25.00%</td><td>&minus;NPR 120,000</td></tr>
+            <tr><td>Balanced</td><td>NPR 50,000</td><td>NPR 50,000</td><td>NPR 0</td><td>0.00%</td><td>NPR 0</td></tr>
+          </tbody></table></div>
+        </div>
+        <div class="emi-formula">
+          <h3>Frequently asked questions</h3>
+          <h4>What should I include as monthly income?</h4><p>Enter the total available income relevant to your budget, such as pay and other regular income. Use after-tax income when comparing the 50/30/20 guideline; estimate variable income carefully.</p>
+          <h4>How do I budget for irregular expenses?</h4><p>Estimate the amount you expect over a year, divide it by 12 and include the monthly equivalent in an appropriate category. Review the estimate as bills change.</p>
+          <h4>What does a negative savings rate mean?</h4><p>It means entered expenses exceed entered income. The negative balance is a monthly shortfall; the calculator does not identify how it will be funded.</p>
+          <h4>What happens when income is zero?</h4><p>The calculator still shows the balance and annual projection, but the savings rate is unavailable because division by zero is undefined.</p>
+          <h4>Does the Household Budget Calculator account for interest or changing bills?</h4><p>No. Its annual projection repeats the entered monthly balance for 12 months without interest. Update the inputs when income or expenses change.</p>
+        </div>
+        <div class="emi-formula"><h3>Explore related calculators</h3><p>Estimate savings growth with the <a href="savings-calculator.html">Savings Calculator</a>, check loan payments with the <a href="emi-calculator.html">EMI Calculator</a>, or explore regular investing with the <a href="sip-calculator.html">SIP Calculator</a>.</p></div>
+        <div class="emi-formula"><h3>Financial disclaimer</h3><p>This tool provides estimates for general information and planning, not financial, investment or tax advice. Actual income, expenses and outcomes may differ. Consider your circumstances and seek qualified advice when needed.</p></div>
+      </div>
+    </section>
+</main>
+<footer><div class="container footer-inner"><span>&copy; PaisaTools</span><nav aria-label="Footer navigation"><a href="index.html">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="disclaimer.html">Disclaimer</a></nav></div></footer>
+<script>
+"use strict";
+function calculateBudget(income, expenses) {
+  if (!Number.isFinite(income) || income < 0 || !Array.isArray(expenses) || expenses.length !== 9 || expenses.some(value => !Number.isFinite(value) || value < 0)) {
+    throw new Error("Enter a non-negative amount for income and every expense. Use zero where needed.");
+  }
+  const totalExpenses = expenses.reduce((sum, value) => sum + value, 0);
+  const balance = income - totalExpenses;
+  const annual = balance * 12;
+  const savingsRate = income === 0 ? null : balance / income * 100;
+  const needs = income * 0.5, wants = income * 0.3, goal = income * 0.2;
+  if (![totalExpenses, balance, annual, needs, wants, goal].every(Number.isFinite) || (savingsRate !== null && !Number.isFinite(savingsRate))) throw new Error("These values are too large to calculate. Please enter smaller values.");
+  return { totalExpenses, balance, annual, savingsRate, needs, wants, goal };
+}
+
+if (typeof document !== "undefined") {
+  const format = value => `\u0930\u0941 ${new Intl.NumberFormat("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(value)}`;
+  const budgetForm = document.getElementById("budget-form");
+  const budgetError = document.getElementById("budget-error");
+  const budgetChart = document.getElementById("budget-chart");
+  const budgetCategories = [["housing", "Housing"], ["food", "Food"], ["transportation", "Transportation"], ["healthcare", "Healthcare"], ["education", "Education"], ["family", "Family expenses"], ["entertainment", "Entertainment"], ["loans", "Loan payments"], ["other", "Other expenses"]];
+  const clearBudget = () => {
+    ["budget-balance", "budget-expenses", "budget-annual"].forEach(id => { document.getElementById(id).textContent = format(0); });
+    ["budget-rate", "budget-needs", "budget-wants", "budget-goal"].forEach(id => { document.getElementById(id).textContent = "\u2014"; });
+    budgetChart.replaceChildren();
+    const message = document.createElement("p"); message.textContent = "Calculate to see your expense breakdown."; budgetChart.append(message);
+  };
+  budgetForm.addEventListener("submit", event => {
+    event.preventDefault();
+    const fields = [document.getElementById("budget-income"), ...budgetCategories.map(([id]) => document.getElementById("budget-" + id))];
+    try {
+      if (fields.some(field => field.value.trim() === "" || !field.validity.valid)) throw new Error("Enter a non-negative amount for income and every expense. Use zero where needed.");
+      const [income, ...expenses] = fields.map(field => Number(field.value));
+      const result = calculateBudget(income, expenses);
+      document.getElementById("budget-balance").textContent = format(result.balance);
+      document.getElementById("budget-expenses").textContent = format(result.totalExpenses);
+      document.getElementById("budget-annual").textContent = format(result.annual);
+      document.getElementById("budget-rate").textContent = result.savingsRate === null ? "Not available (zero income)" : result.savingsRate.toFixed(2) + "%";
+      document.getElementById("budget-needs").textContent = format(result.needs);
+      document.getElementById("budget-wants").textContent = format(result.wants);
+      document.getElementById("budget-goal").textContent = format(result.goal);
+      budgetChart.replaceChildren();
+      budgetCategories.forEach(([, label], i) => {
+        const percent = result.totalExpenses === 0 ? 0 : expenses[i] / result.totalExpenses * 100;
+        const row = document.createElement("div"); row.className = "budget-chart-row";
+        const name = document.createElement("span"); name.textContent = label;
+        const track = document.createElement("div"); track.className = "budget-bar-track"; track.setAttribute("aria-hidden", "true");
+        const bar = document.createElement("div"); bar.className = "budget-bar"; bar.style.width = percent + "%"; track.append(bar);
+        const value = document.createElement("span"); value.className = "budget-chart-value"; value.textContent = format(expenses[i]) + " (" + percent.toFixed(1) + "%)";
+        row.append(name, track, value); budgetChart.append(row);
+      });
+      budgetError.textContent = "";
+    } catch (err) {
+      clearBudget(); budgetError.textContent = err.message;
+    }
+  });
+  budgetForm.addEventListener("reset", () => { budgetError.textContent = ""; clearBudget(); });
+}
+</script>
+</body>
+</html>
